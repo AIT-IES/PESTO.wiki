@@ -1,0 +1,1 @@
+Things to do on the Clients to be able to run PESTO
