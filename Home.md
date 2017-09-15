@@ -9,7 +9,7 @@ The given parts of the program must be copied to the Client computers or to the 
 All of the computers must have python 3 installed and added to the PATH. The firewall must allow a connection between the computers. U need to have the given rights on the computers.. 
 
 
-Under the following link [[Installation|Installation]] u can find a complete description to install PESTO. 
+Under the following link [[Installation|Installation]] u can find the complete description to install PESTO. 
 
 
 # Running PESTO
