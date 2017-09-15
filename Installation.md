@@ -1,1 +1,2 @@
-Things to do on the Clients to be able to run PESTO [[my internal link| internal -ref]]
+# General Information
+Pesto is written in [python](https://www.python.org/) and uses [PsTools](https://technet.microsoft.com/de-de/sysinternals/pstools.aspx)
