@@ -11,7 +11,7 @@ After downloading it, run the installer and choose: Add Python 3.X to PATH
 
 da kommt ein Bild
 
-choose customize Installation and install for all users:
+choose: customize Installation and install for all users:
 
 noch ein Bild 
 
