@@ -4,7 +4,6 @@ It was written in [python](https://www.python.org/) and uses [PsTools](https://t
 
 ## Installing Python
 To run PESTO, python 3 needs to be installed on all of your computers.
-
 U can download the latest version of python form [here](https://www.python.org/downloads/windows/).
 
 After downloading it, run the installer and choose: Add Python 3.X to PATH
