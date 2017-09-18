@@ -114,6 +114,8 @@ bild..
 
 If client.txt was saved you can run the test by double-click on test.bat. At the first start it will ask for your Administrator password (on the master Computer). If everything works fine 2 Windows should appear. One for the execution and one for the Clients (you can see the output on the picture below, by pressing enter you can see all Clients from your clients.txt list)
 
+bild...
+
 If the test was successful you should get the output for all Clients:
 
     \\machine-name or IP:
@@ -125,3 +127,5 @@ If PsExec can't find your host:
     \\machine-name or IP:
     Couldn't Access machine-name or IP:..
 
+If the test wasn't successful you should check if all the steps were done correctly. If you can't find the mistake, you should try the test again, with a Firewall shut down.
+In case a successful test, you should read further [[how to run PESTO|Running PESTO]]
