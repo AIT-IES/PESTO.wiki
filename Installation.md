@@ -2,6 +2,10 @@
 PESTO is a tool to execute tasks parallel on different computers, which are running Windows. (tested on Windows 7)
 It was written in [python](https://www.python.org/) and uses [PsTools](https://technet.microsoft.com/de-de/sysinternals/pstools.aspx) to send tasks between computers. 
 
+PsExec (from PsTools) needs specific permissions on the firewall to be able to execute tasks remotely. If the connection through PsExec doesn't work with the here specified settings, you can shut down the firewall for try (not recommended).
+
+There are some steps to initialize the computers. These steps must be done once (before the very first start of PESTO).
+
 ## Installing Python
 To run PESTO, python 3 needs to be installed on all of your computers.
 You can download the latest version of python form [here](https://www.python.org/downloads/windows/).
@@ -59,3 +63,26 @@ The other option is to type:
 
 If you do so, you can type the password hidden (and the command line will ask for a confirmation).
 
+## Settings on the Firewall
+
+This step must be done with the Clients but not necessery for the Master.
+
+To make a connection with PsExec possible, the File and Printer Sharing and the Remote Service Management must be enabled on all Clients Firewall. (without enabling Remote Service Management PsExec could work, but the time building up a Connection, would arise to 10 - 30 sec) 
+
+### Change Firewall Settings from Control Panel
+
+You can open the advanced settings of the Firewall by:
+
+Control Panel -> System and Security -> Windows Firewall -> Advanced settings
+
+In the Advanced Settings -> Inbound Rules you can enable all the rules from the groups File and Printer Sharing and Remote Service Management by clicking on them and Enable Rule (on the right side)
+
+BILD
+
+### Change Firewall Settings from Command Line
+
+To do the same, type the following (for each group) in the command line (ran as administrator):
+
+    Netsh advfirewall firewall set rule group="Remote Service Management" new enable=yes
+
+    Netsh advfirewall firewall set rule group="File and Printer Sharing" new enable=yes
