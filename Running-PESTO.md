@@ -73,3 +73,7 @@ you need to pass:
 or
 
     \Resources
+
+#### JSON file
+
+If u need to make changes to the System Variables, you can do that by adding a j
