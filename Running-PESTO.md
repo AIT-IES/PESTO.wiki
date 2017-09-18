@@ -76,4 +76,9 @@ or
 
 #### JSON file
 
-If u need to make changes to the System Variables, you can do that by adding a j
+If u need to make changes to the System Variables, you can do that by placing a json file in the Resources Directory. 
+The json file must have the name data.json and has to have the form:
+
+BILD
+
+PATH and abc are the System Variables the other lines the contents (if the Variable exists, the new Content will be appended to it, if it doesnt exists it will be created)
