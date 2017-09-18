@@ -8,8 +8,8 @@ There are some steps to initialize the computers. These steps must be done once 
 
 Some steps: 
 * Activating Administrator account,
-*  Changing Administrator Password,
-*  Firewall Settings
+* Changing Administrator Password,
+* Firewall Settings
 
 can be done automated by running the batch file initialization.bat (can be found in both folders master and client) as Administrator.
  
@@ -30,7 +30,23 @@ und noch ein
 ## Installing PsExec
 
 PsTools can be downloaded from [here](https://technet.microsoft.com/de-de/sysinternals/bb897553.aspx).
-After you downloaded PsTools PsExec must be installed on the computer. That means its path needs to be added to the System PATH.
+After PsTools was downloaded, PsExec must be installed on the computer. That means its path needs to be added to the System PATH.
+
+For example you copy the Folder PsTools to C:\ and add the path C:\PsTools to System PATH. (pstools doesnt need to be copied to C:\, but ist path should be reachable for all users)
+
+### Add path to System PATH
+
+Control Panel -> System and Security -> System -> Advanced System Settings -> Environment Variables...
+
+bilder...
+
+From System Variables choose Path and click on edit.
+
+bilder..
+
+Append the following to the Variable value:
+
+    ;pathtoPsTools
 
 ## Activating the Administrator account
 PsExec executes commands remotely as THE Administrator. On the Master you need the Administrator account because PsExec needs to be ran as Administrator. (there are differences between a user with administrator rights and the Administrator, if you run a command line as administrator and call psexec for remote execution it wont work, but if you run a simple command line (as any user) and call psexec with the 'runas /user:administrator' it will work because the runas command calls the Administrator account)  
