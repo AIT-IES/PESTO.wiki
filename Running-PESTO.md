@@ -125,3 +125,5 @@ Optional parameter (1 by default). It gives the number of users pro computer. (n
 ### Port
 
 Oprional parameter (50000 by default). It is the first port to be used. (all ports will be used between Port and Port + number of computers * number of users/computer)
+
+## Running PESTO
