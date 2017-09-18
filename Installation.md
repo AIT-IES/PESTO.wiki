@@ -4,7 +4,7 @@ It was written in [python](https://www.python.org/) and uses [PsTools](https://t
 
 ## Installing Python
 To run PESTO, python 3 needs to be installed on all of your computers.
-U can download the latest version of python form [here](https://www.python.org/downloads/windows/).
+You can download the latest version of python form [here](https://www.python.org/downloads/windows/).
 
 After downloading it, run the installer and choose: Add Python 3.X to PATH
 
@@ -17,13 +17,13 @@ noch ein Bild
 und noch ein
 
 ## Activating the Administrator account
-PsExec executes commands remotely as THE Administrator. On the Master u need the Administrator account because PsExec needs to be ran as Administrator. (there are differences between a user with administrator rights and the Administrator, if u run a command line as administrator and call psexec for remote execution it wont work, but if u run a simple command line (as any user) and call psexec with the 'runas /user:administrator' it will work because the runas command calls the Administrator account)  
+PsExec executes commands remotely as THE Administrator. On the Master you need the Administrator account because PsExec needs to be ran as Administrator. (there are differences between a user with administrator rights and the Administrator, if you run a command line as administrator and call psexec for remote execution it wont work, but if you run a simple command line (as any user) and call psexec with the 'runas /user:administrator' it will work because the runas command calls the Administrator account)  
 
-On the Clients u need the Administrator account to let psexec execute commands as administrator and to have the proper rights.
+On the Clients you need the Administrator account to let psexec execute commands as administrator and to have the proper rights.
 
 ### Check Administrator account
 
-If the Administrator account is activated, u can check it from the Control Panel( -> User Accounts and Family Safety -> User Accounts -> manage another account) or by typing the line to the command line:
+If the Administrator account is activated, you can check it from the Control Panel( -> User Accounts and Family Safety -> User Accounts -> manage another account) or by typing the line to the command line:
      
     net user Administrator
 
@@ -35,3 +35,26 @@ To activate the Administrator account type in the command line (ran as Administr
 
     net user Administrator /active:yes
 
+## Change Password for Administrator
+
+The Administrator account needs to be password protected, so if it is activated you should change the password to be sure of it.
+All of the Client Computers must have the same Password, the Master can have a different one. There are more ways to change the Password for example from the Control Panel or from a command line.
+
+### Change Password from the Control Panel
+
+Control Panel -> User Accounts and Family Safety -> User Accounts -> manage another account 
+
+Choose Administrator from the list of users and click on Change the Password.
+
+### Change Password from Command Line
+
+You have two options from a command line (ran as adminitrator):
+
+    net user adminitrator <password>
+
+This way you can change a Password simple in one line.
+The other option is to type:
+
+    net user Administrator *
+
+If you do so, you can give the Password hidden (and the command line will ask for a confirmation).
