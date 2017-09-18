@@ -116,5 +116,12 @@ To be able to connect to the shared drive you must know the username and the pas
 To have the proper rights on the Client machines you need to know and pass the password for the Administrator account. (this means that all the Clients must have the same password for the Administrator)
 
 The Masters Administrator password will be asked once (at the very first start) -> master.py calls runas /savecred...
-/savecred means that the password will be remembered for the next time.
- 
+/savecred means that the password will be remembered for further use.
+
+### Number of Windows Users
+
+Optional parameter (1 by default). It gives the number of users pro computer. (not for all of the simulations can be used this mode)
+
+### Port
+
+Oprional parameter (50000 by default). It is the first port to be used. (all ports will be used between Port and Port + number of computers * number of users/computer)
