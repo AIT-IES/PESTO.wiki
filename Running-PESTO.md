@@ -26,10 +26,32 @@ bilddd
 
 The working directory must be a path on the Clients. If it doesnt exists it will be created (and at the end of the simulation it will be deleted if its possible). This is the directory in which the simulation will run.
 
-In case of running a simulation on more Windows users, all users will have an own working directory -> Working Directory\MyUserX (X is for the number of the user). If the working directory must be given in the task somehow ->
+In case of running a simulation on more Windows users, all users will have an own working directory -> Working Directory\MyUserX (X is for the number of the user). 
+
+If the working directory must be given in the task somehow ->
 
     scriptToRun ... ... ... pathofWorkingDirectory ... ...
 
-In case of more users the task will be changed to ->
+In case of more users the task will be changed automated to ->
 
     scriptToRun ... ... ... pathofWorkingDirectory\MyUserX ... ...
+
+The purpose of the working directory shortly:
+
+* resources from Resources Directory will be copied to Working Directory
+* running simulation in Working Directory
+* copy results from Working Directory to Results Directory
+
+some examples for passing the Working Directory:
+
+    C:\WorkingDirectory
+
+Correct for one and for more Windows users too. (C:\ reachable for all)
+
+    R:\
+
+Correct for all cases if R:\ is reachable. (an error will occur that Working Directory cant be deleted but its not really a Problem (the Containment will be deleted))
+
+    C:\users\User1\workingdir....
+
+Not correct for more users -> just User1 can reach it!
