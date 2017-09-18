@@ -48,13 +48,14 @@ Choose Administrator from the list of users and click on Change the Password.
 
 ### Change Password from Command Line
 
-You have two options from a command line (ran as adminitrator):
+You have two options from a command line (ran as administrator):
 
     net user adminitrator <password>
 
 This way you can change a Password simple in one line.
 The other option is to type:
 
-    net user Administrator *
+    net user administrator *
 
-If you do so, you can give the Password hidden (and the command line will ask for a confirmation).
+If you do so, you can type the password hidden (and the command line will ask for a confirmation).
+
