@@ -97,6 +97,8 @@ At the end of the simulation all the results and all the logfiles (one from each
 To transfer data between the Master and the Clients you need to use a shared drive. All shared drives have a Network Path (something like this: \\computername\letter). You can pass your shared drive to PESTO by using this Network Path. 
 On Windows, shared drives have a limitation in the number of connections (on Windows 7 its 20 connections), every user connected to the drive counts as a connection (so for example you can use 20 computers with 1 user or 5 computers with 4 users...)
 
+The shared drive should be owned by the Master (it checks if the Resources Directory exists)
+
 U can check and close the connections of your shared drive from the machine, where it was created:
 
 right click on Computer -> Manage -> Shared Folders -> Sessions
@@ -104,3 +106,15 @@ right click on Computer -> Manage -> Shared Folders -> Sessions
 PESTO creates connections and deletes them at the end.
 
 (if you use PESTO with 20 Clients, the Master wont be able to copy its logfile to the Results Directory on the shared drive -> reached Limit, the logfile will be saved to the PESTO-master folder with the current time unformatted (logfile_mastertime.time()))
+
+#### Username and Password to the Shared Drive
+
+To be able to connect to the shared drive you must know the username and the password of the user, who created it.
+
+### Administrator Password
+
+To have the proper rights on the Client machines you need to know and pass the password for the Administrator account. (this means that all the Clients must have the same password for the Administrator)
+
+The Masters Administrator password will be asked once (at the very first start) -> master.py calls runas /savecred...
+/savecred means that the password will be remembered for the next time.
+ 
