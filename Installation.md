@@ -32,7 +32,7 @@ und noch ein
 PsTools can be downloaded from [here](https://technet.microsoft.com/de-de/sysinternals/bb897553.aspx).
 After PsTools was downloaded, PsExec must be installed on the computer. That means its path needs to be added to the System PATH.
 
-For example you copy the Folder PsTools to C:\ and add the path C:\PsTools to System PATH. (pstools doesnt need to be copied to C:\, but ist path should be reachable for all users)
+For example you copy the Folder PsTools to C:\ and add the path C:\PsTools to System PATH. (pstools doesnt need to be copied to C:\ , but ist path should be reachable for all users)
 
 ### Add path to System PATH
 
