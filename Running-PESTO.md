@@ -22,7 +22,7 @@ The client names(or IP adresses) always should be written in new lines in the fi
 
 bilddd
 
-## Working Directory
+### Working Directory
 
 The working directory must be a path on the Clients. If it doesnt exists it will be created (and at the end of the simulation it will be deleted if its possible). This is the directory in which the simulation will run.
 
@@ -55,3 +55,21 @@ Correct for all cases if R:\ is reachable. (an error will occur that Working Dir
     C:\users\User1\workingdir....
 
 Not correct for more users -> just User1 can reach it!
+
+### Resources Directory
+
+This directory has to be on a shared drive and it contains all the files necessary to the simulation.
+
+The relative path to the shared drive needs to be passed to the program. 
+
+For example if the Resources Directory is:
+
+    X:\Resources
+
+you need to pass:
+
+    Resources          
+
+or
+
+    \Resources
