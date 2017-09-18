@@ -29,7 +29,8 @@ und noch ein
 
 ## Installing PsExec
 
-PsExec can be downloaded from [here](https://technet.microsoft.com/de-de/sysinternals/bb897553.aspx)
+PsTools can be downloaded from [here](https://technet.microsoft.com/de-de/sysinternals/bb897553.aspx).
+After you downloaded PsTools PsExec must be installed on the computer. That means its path needs to be added to the System PATH.
 
 ## Activating the Administrator account
 PsExec executes commands remotely as THE Administrator. On the Master you need the Administrator account because PsExec needs to be ran as Administrator. (there are differences between a user with administrator rights and the Administrator, if you run a command line as administrator and call psexec for remote execution it wont work, but if you run a simple command line (as any user) and call psexec with the 'runas /user:administrator' it will work because the runas command calls the Administrator account)  
@@ -100,17 +101,17 @@ To do the same, type the following (for each group) in the command line (ran as 
 
 ## Copy PESTO to the computers
 
-PESTO contains two folders master and client. The folder client must be copied to all the Clients, placed on the C:\ directory. (The master Computer must know the path to the client to execute it.)
+PESTO contains the folders PESTO-master and PESTO-client. The folder PESTO-client must be copied to all the Clients, placed on the C:\ directory. (The master Computer must know the path to the client to execute it.)
 
 Bild (C:\ mit client)
 
-The folder master should be placed on the Master Computer. The PATH of master is not important, can be copied anywhere.
+The folder PESTO-master should be placed on the Master Computer. The PATH of master is not important, can be copied anywhere.
 
 ## Test PsExec
 
 If you were following these steps carefully, your computers should be able to execute commands remotely with PsExec on the Clients.
 
-To test your computers, you can find folders named test in both directories master and client. In the Clients test folder, there is just a python file test.py, that will be executed by PsExec. In the Masters test Folder you can find a textfile called clients.txt and a batch file called test.bat.
+To test your computers, you can find folders named client-test and master-test in PESTO. In the Clients test folder, there is just a python file test.py, that will be executed by PsExec. In the Masters test Folder you can find a textfile called clients.txt and a batch file called test.bat.
 
 Open the file client.txt and write your machine names or IP adresses in it (enter separated):
 
