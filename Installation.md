@@ -93,3 +93,35 @@ To do the same, type the following (for each group) in the command line (ran as 
     Netsh advfirewall firewall set rule group="Remote Service Management" new enable=yes
 
     Netsh advfirewall firewall set rule group="File and Printer Sharing" new enable=yes
+
+## Copy PESTO to the computers
+
+PESTO contains two folders master and client. The folder client must be copied to all the Clients, placed on the C:\ directory. (The master Computer must know the path to the client to execute it.)
+
+Bild (C:\ mit client)
+
+The folder master should be placed on the Master Computer. The PATH of master is not important, can be copied anywhere.
+
+## Test PsExec
+
+If you were following these steps carefully, your computers should be able to execute commands remotely with PsExec on the Clients.
+
+To test your computers, you can find folders named test in both directories master and client. In the Clients test folder, there is just a python file test.py, that will be executed by PsExec. In the Masters test Folder you can find a textfile called clients.txt and a batch file called test.bat.
+
+Open the file client.txt and write your machine names or IP adresses in it (enter separated):
+
+bild..
+
+If client.txt was saved you can run the test by double-click on test.bat. At the first start it will ask for your Administrator password (on the master Computer). If everything works fine 2 Windows should appear. One for the execution and one for the Clients (you can see the output on the picture below, by pressing enter you can see all Clients from your clients.txt list)
+
+If the test was successful you should get the output for all Clients:
+
+    \\machine-name or IP:
+
+    Executed test.py on machin-name or IP
+
+If PsExec can't find your host:
+
+    \\machine-name or IP:
+    Couldn't Access machine-name or IP:..
+
