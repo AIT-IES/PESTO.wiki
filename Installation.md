@@ -27,9 +27,9 @@ noch ein Bild
 
 und noch ein
 
-## Installin PsExec
+## Installing PsExec
 
-
+PsExec can be downloaded from [here](https://technet.microsoft.com/de-de/sysinternals/bb897553.aspx)
 
 ## Activating the Administrator account
 PsExec executes commands remotely as THE Administrator. On the Master you need the Administrator account because PsExec needs to be ran as Administrator. (there are differences between a user with administrator rights and the Administrator, if you run a command line as administrator and call psexec for remote execution it wont work, but if you run a simple command line (as any user) and call psexec with the 'runas /user:administrator' it will work because the runas command calls the Administrator account)  
