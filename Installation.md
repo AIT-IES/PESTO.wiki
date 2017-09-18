@@ -6,6 +6,13 @@ PsExec (from PsTools) needs specific permissions on the firewall to be able to e
 
 There are some steps to initialize the computers. These steps must be done once (before the very first start of PESTO).
 
+Some steps: 
+* Activating Administrator account,
+*  Changing Administrator Password,
+*  Firewall Settings
+
+can be done automated by running the batch file initialization.bat (can be found in both folders master and client) as Administrator.
+ 
 ## Installing Python
 To run PESTO, python 3 needs to be installed on all of your computers.
 You can download the latest version of python form [here](https://www.python.org/downloads/windows/).
