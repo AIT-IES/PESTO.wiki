@@ -1,3 +1,4 @@
+### PESTO-example
 As a simple example we can **execute** tasks on the Clients, calling a **Batch file**. 
 The **Batch file** has one parameter, the output file name.
 
@@ -36,3 +37,19 @@ _tasks.json_:
 In this file you can find the tasks. All task has the same format, calls _example.bat_ and has the parameter for the name of the output file.
 
 _PESTO.json_ is a jsonfile to change _System Variables_. In this case we dont need it, but you can run a test with and without it, to see the differences (if there is a json file, you can read about the changes in the logfiles, if there is no json file, the logfiles just write that no _System Variables_ were changed)
+
+_example.bat_:
+
+    @echo off
+
+    @echo PESTO - Example>%1.txt
+    @echo %username%>>%1.txt
+    @echo %computername%>>%1.txt
+
+    echo File, %2.txt was written.
+
+The _Batch file_ writes the _username_ and the _computername_ to a file, named  from the parameter.
+
+### Run example
+
+If the [[Installation|Installation]] of **PESTO** was successful, you can try the **Example**.
