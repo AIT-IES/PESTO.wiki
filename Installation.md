@@ -120,23 +120,27 @@ To do the same, type the following (for each group) in the _Command Line_ (**ran
 
 ## Step VI: Copy PESTO to the computers
 
-PESTO contains the folders PESTO-master and PESTO-client. The folder PESTO-client must be copied to all the Clients, placed on the C:\ directory. (The master Computer must know the path to the client to execute it.)
+**PESTO** contains the folders **PESTO-master** and **PESTO-client**. The folder **PESTO-client** must be copied to all the **Clients**, placed on the _C:\_ Directory -> _C:\PESTO-client_. (The master computer must know the path to the client to execute it.)
 
 Bild (C:\ mit client)
 
-The folder PESTO-master should be placed on the Master Computer. The PATH of master is not important, can be copied anywhere.
+The folder **PESTO-master** should be placed on the **Master** computer. The path of **PESTO-master** is not important, it can be copied anywhere.
 
-## Step VII (optional): Test PsExec
+## Step VII: Shared drive settings
 
-If you were following these steps carefully, your computers should be able to execute commands remotely with PsExec on the Clients.
 
-To test your computers, you can find folders named client-test and master-test in PESTO. In the Clients test folder, there is just a python file test.py, that will be executed by PsExec. In the Masters test Folder you can find a textfile called clients.txt and a batch file called test.bat.
 
-Open the file client.txt and write your machine names or IP adresses in it (enter separated):
+## Step VIII (optional): Test PsExec
+
+If you were following these steps carefully, your computers should be able to **execute commands remotely** with **PsExec** on the Clients.
+
+To **test** your computers, you can find folders named **client-test** and **master-test** in **PESTO-test**. In the Clients test folder, there is just a python file test.py, that will be executed by PsExec.**Copy** _client-test_ to the Clients _C:\_ directory. In the Masters test folder you can find a textfile called _clients.txt_ and a batch file called _test.bat_. **Copy** _master-test_ to the Master (anywhere).
+
+**Open** the file _client.txt_ and **write** your machine names or IP adresses in it (enter separated):
 
 bild..
 
-If client.txt was saved you can run the test by double-click on test.bat. At the first start it will ask for your Administrator password (on the master Computer). If everything works fine 2 Windows should appear. One for the execution and one for the Clients (you can see the output on the picture below, by pressing enter you can see all Clients from your clients.txt list)
+If client.txt was saved you can run the test by **double-click** on _test.bat_. At the first start it will ask for your Administrator password (on the master Computer). If everything works fine 2 windows should appear. One for the execution and one for the Clients (you can see the output on the picture below, by pressing enter you can see all Clients from your clients.txt list)
 
 bild...
 
@@ -151,6 +155,6 @@ If PsExec can't find your host:
     \\machine-name or IP:
     Couldn't Access machine-name or IP:..
 
-If the test wasn't successful you should check if all the steps were done correctly. If you can't find the mistake, you should try the test again, with a Firewall shut down.
+If the test wasn't successful you should check if all the steps were done correctly. If you can't find the mistake, you should try the test again, with **the Firewall shut down**.
 
-In case a successful test, you should read further [[how to run PESTO|Running PESTO]]
+In case of a successful test, you should read further [[how to run PESTO|Running PESTO]]
