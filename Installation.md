@@ -14,14 +14,14 @@ Installing **PESTO**:
 Steps **III, IV** and **V** can be performed automated by **running** _**PESTO**\initialization.bat_ **as administrator** on all computers.
  
 ## Step I: Installing Python
-To run PESTO, python 3 needs to be installed on all of your computers.
-You can download the latest version of python form [here](https://www.python.org/downloads/windows/).
+To run **PESTO**, **python3** needs to be installed on all of your computers.
+You can download the latest version of **python** [here](https://www.python.org/downloads/windows/).
 
-After downloading it, run the installer and choose: Add Python 3.X to PATH
+After downloading it, run the installer and tag: _Add Python 3.X to PATH_
 
 da kommt ein Bild
 
-choose: Customize Installation and install for all users:
+click: _Customize Installation_ and tag _install for all users_
 
 noch ein Bild 
 
@@ -29,10 +29,12 @@ und noch ein
 
 ## Step II: Installing PsExec
 
-PsTools can be downloaded from [here](https://technet.microsoft.com/de-de/sysinternals/bb897553.aspx).
-After PsTools was downloaded, PsExec must be installed on the computer. That means its path needs to be added to the System PATH.
+If **PESTO** will be used with **more** Windows users on a computer, **PsExec** must be "installed" on all computers. In case of just **one** Windows user, installing **PsExec** just on the **Master** is enough.
 
-For example you copy the Folder PsTools to C:\ and add the path C:\PsTools to System PATH. (pstools doesnt need to be copied to C:\ , but its path should be reachable for all users)
+**PsTools** can be downloaded [here](https://technet.microsoft.com/de-de/sysinternals/bb897553.aspx).
+After **PsTools** was downloaded, **PsExec** must be installed on the computer. That means its path needs to be added to the **System PATH**.
+
+(For example you copy the folder **PsTools** to _C:\_ and add the path _C:\PsTools_ to **System PATH**. (pstools doesnt need to be copied to C:\ , but its path should be accessible for all users))
 
 ### Add path to System PATH
 
