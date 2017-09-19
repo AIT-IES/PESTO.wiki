@@ -1,17 +1,17 @@
 ## General Information
-PESTO is a tool to execute tasks parallel on different computers, which are running Windows. (tested on Windows 7)
+**PESTO** is a tool to execute tasks parallel on different computers,under **Windows**. (tested on Windows 7)
 It was written in [python](https://www.python.org/) and uses [PsTools](https://technet.microsoft.com/de-de/sysinternals/pstools.aspx) to send tasks between computers. 
 
-PsExec (from PsTools) needs specific permissions on the firewall to be able to execute tasks remotely. If the connection through PsExec doesn't work with the here specified settings, you can shut down the firewall for try (not recommended).
+Installing **PESTO**:
+* **Step I:** install **python3** for all users and add it to the **System PATH**
+* **Step II:** download **PsTools** to all of your computers and add it to the **SystemPATH**
+* **Step III:** activate the **Administrator account** for all of your computers
+* **Step IV:** change all **Administrator passwords** to a common one
+* **Step V:** **Firewall** settings
+* **Step VI:** copy **PESTO** to the computers
+* **Step VII** (optional) **:** test **PsExec** 
 
-There are some steps to initialize the computers. These steps must be done once (before the very first start of PESTO).
-
-Some steps: 
-* Activating Administrator account,
-* Changing Administrator Password,
-* Firewall Settings
-
-can be done automated by running the batch file initialization.bat (can be found in the PESTO folder) as Administrator.
+Steps **III, IV** and **V** can be performed automated by **running** _**PESTO**\initialization.bat_ **as administrator** on all computers.
  
 ## Step I: Installing Python
 To run PESTO, python 3 needs to be installed on all of your computers.
