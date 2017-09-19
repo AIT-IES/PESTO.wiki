@@ -63,7 +63,7 @@ If the [[Installation|Installation]] of **PESTO** was successful, you can try th
 (Working Directory will be created if it doesnt exist and will be deleted if can be..)
 
 #### One Windows user per Client
-    `python ..\PESTO-master\master.py ..\clients.json <path to Working Directory on Client> example-Resources example-Results \\shared\drive ..\tasks.json <administrator Password>`
+    python ..\PESTO-master\master.py ..\clients.json <path to Working Directory on Client> example-Resources example-Results \\shared\drive ..\tasks.json <administrator Password>
 
 #### More Windows users per Client
     python ..\PESTO-master\master.py ..\clients.json <path to Working Directory on Client> example-Resources example-Results \\shared\drive ..\tasks.json <administrator Password> 3
