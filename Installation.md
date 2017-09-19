@@ -71,14 +71,14 @@ To activate the Administrator account type in the _Command Line_ (**ran as Admin
 
 ## Step IV: Change Password for Administrator
 
-The Administrator account needs to be password protected, so if it is activated you should change the password to be sure of it.
-All of the Client Computers must have the same Password, the Master can have a different one. There are more ways to change the Password for example from the Control Panel or from a command line.
+The **Administrator account** needs to be password protected, so if it is activated you should change the password to be sure of it.
+**All of the computers** must have the **same password**. There are more ways to change the **password**, for example from the _Control Panel_ or from the _Command Line_.
 
 ### Change Password from the Control Panel
 
-Control Panel -> User Accounts and Family Safety -> User Accounts -> manage another account 
+_Control Panel -> User Accounts and Family Safety -> User Accounts -> manage another account_ 
 
-Choose Administrator from the list of users and click on Change the Password.
+Choose _Administrator_ from the list of users and click on _Change the password_.
 
 ### Change Password from Command Line
 
