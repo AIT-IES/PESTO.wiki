@@ -11,7 +11,7 @@ Some steps:
 * Changing Administrator Password,
 * Firewall Settings
 
-can be done automated by running the batch file initialization.bat (can be found in both folders master and client) as Administrator.
+can be done automated by running the batch file initialization.bat (can be found in the PESTO folder) as Administrator.
  
 ## Installing Python
 To run PESTO, python 3 needs to be installed on all of your computers.
