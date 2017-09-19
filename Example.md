@@ -60,6 +60,14 @@ If the [[Installation|Installation]] of **PESTO** was successful, you can try th
 * you can create a **Result Directory** on the shared drive (not necessary, if not, it will be created atumatically)
 * **RUN PESTO** from _Command Line_:
 
+(Working Directory will be created if it doesnt exist and will be deleted if can be..)
+
+#### One Windows user per Client
     `python ..\PESTO-master\master.py ..\clients.json <path to Working Directory on Client> example-Resources example-Results \\shared\drive ..\tasks.json <administrator Password> `
 
-(Working Directory will be created if it doesnt exist and will be deleted)
+#### More Windows users per Client
+`python ..\PESTO-master\master.py ..\clients.json <path to Working Directory on Client> example-Resources example-Results \\shared\drive ..\tasks.json <administrator Password> 3`
+
+### Results
+
+If the example was succesful you will get a Directory _example-Results_ created on the shared drive. The Contents of this Results Directory will be 10 files (_resultX.txt) and logfiles for all Client and the master.
