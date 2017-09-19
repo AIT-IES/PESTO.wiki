@@ -9,7 +9,8 @@ Installing **PESTO**:
 * **Step IV:** change all **Administrator passwords** to a common one
 * **Step V:** **Firewall** settings
 * **Step VI:** copy **PESTO** to the computers
-* **Step VII** (optional) **:** test **PsExec** 
+* **Step VII:** **shared drive** settings
+* **Step VIII** (optional) **:** test **PsExec** 
 
 Steps **III, IV** and **V** can be performed automated by **running** _**PESTO**\initialization.bat_ **as administrator** on all computers.
  
