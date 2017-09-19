@@ -13,7 +13,7 @@ Some steps:
 
 can be done automated by running the batch file initialization.bat (can be found in the PESTO folder) as Administrator.
  
-## Installing Python
+## Step I: Installing Python
 To run PESTO, python 3 needs to be installed on all of your computers.
 You can download the latest version of python form [here](https://www.python.org/downloads/windows/).
 
@@ -27,7 +27,7 @@ noch ein Bild
 
 und noch ein
 
-## Installing PsExec
+## Step II: Installing PsExec
 
 PsTools can be downloaded from [here](https://technet.microsoft.com/de-de/sysinternals/bb897553.aspx).
 After PsTools was downloaded, PsExec must be installed on the computer. That means its path needs to be added to the System PATH.
@@ -48,7 +48,7 @@ Append the following to the Variable value:
 
     ;pathtoPsTools
 
-## Activating the Administrator account
+## Step III: Activating the Administrator account
 PsExec executes commands remotely as THE Administrator. On the Master you need the Administrator account because PsExec needs to be ran as Administrator. (there are differences between a user with administrator rights and the Administrator, if you run a command line as administrator and call psexec for remote execution it wont work, but if you run a simple command line (as any user) and call psexec with the 'runas /user:administrator' it will work because the runas command calls the Administrator account)  
 
 On the Clients you need the Administrator account to let psexec execute commands as administrator and to have the proper rights.
@@ -67,7 +67,7 @@ To activate the Administrator account type in the command line (ran as Administr
 
     net user Administrator /active:yes
 
-## Change Password for Administrator
+## Step IV: Change Password for Administrator
 
 The Administrator account needs to be password protected, so if it is activated you should change the password to be sure of it.
 All of the Client Computers must have the same Password, the Master can have a different one. There are more ways to change the Password for example from the Control Panel or from a command line.
@@ -91,7 +91,7 @@ The other option is to type:
 
 If you do so, you can type the password hidden (and the command line will ask for a confirmation).
 
-## Settings on the Firewall
+## Step V: Firewall settings
 
 This step must be done with the Clients but not necessery for the Master.
 
@@ -115,7 +115,7 @@ To do the same, type the following (for each group) in the command line (ran as 
 
     Netsh advfirewall firewall set rule group="File and Printer Sharing" new enable=yes
 
-## Copy PESTO to the computers
+## Step VI: Copy PESTO to the computers
 
 PESTO contains the folders PESTO-master and PESTO-client. The folder PESTO-client must be copied to all the Clients, placed on the C:\ directory. (The master Computer must know the path to the client to execute it.)
 
@@ -123,7 +123,7 @@ Bild (C:\ mit client)
 
 The folder PESTO-master should be placed on the Master Computer. The PATH of master is not important, can be copied anywhere.
 
-## Test PsExec
+## Step VII (optional): Test PsExec
 
 If you were following these steps carefully, your computers should be able to execute commands remotely with PsExec on the Clients.
 
