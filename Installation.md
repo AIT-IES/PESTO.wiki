@@ -82,36 +82,36 @@ Choose _Administrator_ from the list of users and click on _Change the password_
 
 ### Change Password from Command Line
 
-You have two options from a command line (ran as administrator):
+You have two options from a _Command Line_ (**ran as Administrator**):
 
     net user adminitrator <password>
 
-This way you can change a Password simple in one line.
+This way you can change a password simple in one line.
 The other option is to type:
 
     net user administrator *
 
-If you do so, you can type the password hidden (and the command line will ask for a confirmation).
+If you do so, you can type the password **hidden** (and the command line will ask for a **confirmation**).
 
 ## Step V: Firewall settings
 
-This step must be done with the Clients but not necessery for the Master.
+This step must be performed on **all of the Clients**, but **not** necessery for the **Master**.
 
-To make a connection with PsExec possible, the File and Printer Sharing and the Remote Service Management must be enabled on all Clients Firewall. (without enabling Remote Service Management PsExec could work, but the time building up a Connection, would arise to 10 - 30 sec) 
+To make a **connection** with **PsExec** possible, the _File and Printer Sharing_ and the _Remote Service Management_ must be **enabled on all Clients Firewall**. (without enabling Remote Service Management PsExec could work, but the time, building up a connection, would arise to 10 - 30 sec) 
 
 ### Change Firewall Settings from Control Panel
 
 You can open the advanced settings of the Firewall by:
 
-Control Panel -> System and Security -> Windows Firewall -> Advanced settings
+_Control Panel -> System and Security -> Windows Firewall -> Advanced settings_
 
-In the Advanced Settings -> Inbound Rules you can enable all the rules from the groups File and Printer Sharing and Remote Service Management by clicking on them and Enable Rule (on the right side)
+In the _Advanced Settings -> Inbound Rules_ you can enable all the rules from the groups _File and Printer Sharing_ and _Remote Service Management_ by **clicking** on them and _Enable Rule_ (on the right side)
 
 BILD
 
 ### Change Firewall Settings from Command Line
 
-To do the same, type the following (for each group) in the command line (ran as administrator):
+To do the same, type the following (for each group) in the _Command Line_ (**ran as Administrator**):
 
     Netsh advfirewall firewall set rule group="Remote Service Management" new enable=yes
 
