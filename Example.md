@@ -1,2 +1,38 @@
 As a simple example we can **execute** tasks on the Clients, calling a **Batch file**. 
-The **Batch file** has one parameter, the output file name. In the folder **PESTO-example** there are two files, _tasks.json_ and _clients.json_ and a directory _example-Resources_, with _example.bat_ and _PESTO.json_
+The **Batch file** has one parameter, the output file name.
+
+The folder **PESTO-example** contains two files (_tasks.json_ and _clients.json_= and a directory (_example-Resources_, with _example.bat_ and _PESTO.json_)
+
+_clients.json_:
+
+    {
+    "clients":
+     [
+     "client1",
+     "client2"
+     ]
+    }
+
+_client1_, _client2_ are the Client computers names. You must change them to your computers. (the number of Clients is limited just by the shared drive capacity)
+
+_tasks.json_:
+
+    {
+    "tasks":
+     [
+     "example.bat result1",
+     "example.bat result2",
+     "example.bat result3",
+     "example.bat result4",
+     "example.bat result5",
+     "example.bat result6",
+     "example.bat result7",
+     "example.bat result8",
+     "example.bat result9",
+     "example.bat result10"
+     ]
+    }
+
+In this file you can find the tasks. All task has the same format, calls _example.bat_ and has the parameter for the name of the output file.
+
+_PESTO.json_ is a jsonfile to change _System Variables_. In this case we dont need it, but you can run a test with and without it, to see the differences (if there is a json file, you can read about the changes in the logfiles, if there is no json file, the logfiles just write that no _System Variables_ were changed)
