@@ -10,6 +10,8 @@ Before using **PESTO** you need to "install" it.
 * the **Administrator account** must be activated
 * all computers must have the same **Administrator password**
 * **Firewall** settings 
+* **PESTO** must be copied to the computers
+* **shared drive** settings
 
 Under the following [[link|Installation]] u can find the complete description to install **PESTO**. 
 
