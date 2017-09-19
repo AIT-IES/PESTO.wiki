@@ -52,4 +52,10 @@ The _Batch file_ writes the _username_ and the _computername_ to a file, named  
 
 ### Run example
 
-If the [[Installation|Installation]] of **PESTO** was successful, you can try the **Example**.
+If the [[Installation|Installation]] of **PESTO** was successful, you can try the **example**.
+
+* **Copy** _example-Resources_ to the **shared drive** (with or without PESTO.json)
+* **Copy** _clients.json_ and _tasks.json_ to the master (accessible for PESTO)
+* **Change** the clients in _clients.json_ to your **own Clients** (dont change anything on _tasks.json_)
+* you can create a **Result Directory** on the shared drive (not necessary, if not, it will be created atumatically)
+* **RUN PESTO** from _Command Line_:
