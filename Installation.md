@@ -38,26 +38,26 @@ After **PsTools** was downloaded, **PsExec** must be installed on the computer. 
 
 ### Add path to System PATH
 
-Control Panel -> System and Security -> System -> Advanced System Settings -> Environment Variables...
+_Control Panel -> System and Security -> System -> Advanced System Settings -> Environment Variables..._
 
 bilder...
 
-From System Variables choose Path and click on edit.
+From _System Variables_ choose _Path_ and click on _edit_.
 
 bilder..
 
-Append the following to the Variable value:
+Append the following to the _Variable value_:
 
     ;pathtoPsTools
 
 ## Step III: Activating the Administrator account
-PsExec executes commands remotely as THE Administrator. On the Master you need the Administrator account because PsExec needs to be ran as Administrator. (there are differences between a user with administrator rights and the Administrator, if you run a command line as administrator and call psexec for remote execution it wont work, but if you run a simple command line (as any user) and call psexec with the 'runas /user:administrator' it will work because the runas command calls the Administrator account)  
+**PsExec** executes commands remotely as **THE Administrator**. On the Master you need the Administrator account activated because **PsExec** needs to be ran as **Administrator**. (there are differences between a user with administrator rights and the Administrator, if you run a command line as administrator and call psexec for remote execution it wont work in some cases, but if you run a simple command line (as any user) and call psexec with the 'runas /user:administrator' it will work, because the runas command calls the Administrator account)  
 
-On the Clients you need the Administrator account to let psexec execute commands as administrator and to have the proper rights.
+On the Clients you need the Administrator account to let PsExec execute commands as Administrator. (creating Windows users needs Administrator rights..)
 
 ### Check Administrator account
 
-If the Administrator account is activated, you can check it from the Control Panel( -> User Accounts and Family Safety -> User Accounts -> manage another account) or by typing the line to the command line:
+If the **Administrator account** is **activated**, you can check it from the _Control Panel( -> User Accounts and Family Safety -> User Accounts -> manage another account)_ or by typing the following line to the _Command Line_:
      
     net user Administrator
 
@@ -65,7 +65,7 @@ If the Administrator account is activated, you can check it from the Control Pan
 
 ### Activate Administrator account
 
-To activate the Administrator account type in the command line (ran as Administrator):
+To activate the Administrator account type in the _Command Line_ (**ran as Administrator**):
 
     net user Administrator /active:yes
 
