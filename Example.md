@@ -66,7 +66,7 @@ If the [[Installation|Installation]] of **PESTO** was successful, you can try th
     `python ..\PESTO-master\master.py ..\clients.json <path to Working Directory on Client> example-Resources example-Results \\shared\drive ..\tasks.json <administrator Password>`
 
 #### More Windows users per Client
-    `python ..\PESTO-master\master.py ..\clients.json <path to Working Directory on Client> example-Resources example-Results \\shared\drive ..\tasks.json <administrator Password> 3`
+    python ..\PESTO-master\master.py ..\clients.json <path to Working Directory on Client> example-Resources example-Results \\shared\drive ..\tasks.json <administrator Password> 3
 
 ### Results
 
