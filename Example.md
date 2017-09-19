@@ -60,5 +60,6 @@ If the [[Installation|Installation]] of **PESTO** was successful, you can try th
 * you can create a **Result Directory** on the shared drive (not necessary, if not, it will be created atumatically)
 * **RUN PESTO** from _Command Line_:
 
-     python ..\PESTO-master\master.py ..\clients.json <path to Working Directory on Client> example-Resources 
-     example-results \\shared\drive ..\tasks.json <administrator Password> 
+    `python ..\PESTO-master\master.py ..\clients.json <path to Working Directory on Client> example-Resources example-Results \\shared\drive ..\tasks.json <administrator Password> `
+
+(Working Directory will be created if it doesnt exist and will be deleted)
