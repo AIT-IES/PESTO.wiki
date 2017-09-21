@@ -1,26 +1,50 @@
 ## General Information
 
-In this section you can learn about using PESTO. If your computers wasn't initialized before, you can do that now by using [[this description|Installation]]. 
+In this section you can learn about using **PESTO**. If your computers wasn't initialized before, you can do that now, by reading [[this description|Installation]]. 
 
-To execute a simulation parallel on more computers using PESTO you need to pass several arguments to the program.
-There needs to be a list with all your Clients, three directories (one for resources, for results and for a working directory), a shared drive and a list of tasks.
+**Parameters:**
+* list of **Client computers**
+* _working directory_
+* _resources directory_
+* _results directory_
+* **shared drive**
+* _**TASKS**_
+* _password_
+* _number of Windows users_ (**optional**)
+* the first _port_ (**optional**)
 
-In the following i will describe all the parameters of PESTO and after that, i will show the way to run it.
+
+In the following, all parameters will be described.
 
 ## Input Parameters
 
 ### List of Clients
 
-The list of Clients must be a file with the names or the ip adresses of the client computers. The file format can be anything what can be read by:
+If the Client computer can be pinged by ist name, it can be used in this list instead of the IP-address.
+The **list of Clients** must be in a **json file**, formatted like this:
 
-    file = open(clientsfile,'r')
-    Clients = file.readlines()
+    {
+    "clients":
+     [
+     "client1",
+     "127.0.0.0"
+     ]
+    }
 
-The simplest would be a txt file. 
+This is a short example for two Clients, _"client1"_ and _"127.0.0.0"_. The keyword _"clients"_ can be anything, you can even use more keywords:
 
-The client names(or IP adresses) always should be written in new lines in the file without any Separation (coma or sg. like that)
+    {
+    "client1":
+     [
+     "client1"
+     ],
+    "client2":
+     [
+     "127.0.0.0"
+     ]
+    }
 
-bilddd
+It has the same effect as before.
 
 ### Working Directory
 
