@@ -133,7 +133,9 @@ The **Administrator account** on the master must have **full control over the sh
 * the **password** for the **Administrator account** must be passed anyway 
 * (all Administrator accounts must have the same password) 
 
-(genaue Beschreibung kann ich leider nur später)
+To add the **Administrator account full control over the shared drive**:
+
+_Computer -> Shared drive_ 
 
 ## Step VIII (optional): Test PsExec
 
