@@ -128,25 +128,17 @@ right click on _Computer -> Manage -> Shared Folders -> Sessions_
 
 PESTO creates connections and deletes them after finishing the Simulation.
 
-(if you use PESTO with 20 Clients, the Master wont be able to copy its logfile to the Results Directory on the shared drive -> reached Limit, the logfile will be saved to the PESTO-master folder with the current time unformatted (logfile_mastertime.time()))
-
-#### Username and Password to the Shared Drive
-
-To be able to connect to the shared drive you must know the username and the password of the user, who created it.
 
 ### Administrator Password
 
-To have the proper rights on the Client machines you need to know and pass the password for the Administrator account. (this means that all the Clients must have the same password for the Administrator)
-
-The Masters Administrator password will be asked once (at the very first start) -> master.py calls runas /savecred...
-/savecred means that the password will be remembered for further use.
+To be able to **connect to shared drive** and to have the proper **rights** on the Clients, the **Administrator password** must be passed.
 
 ### Number of Windows Users
 
-Optional parameter (1 by default). It gives the number of users pro computer. (not for all of the simulations can be used this mode)
+**Optional parameter** (1 by default). It is the number of users per computer. 
 
 ### Port
 
-Oprional parameter (50000 by default). It is the first port to be used. (all ports will be used between Port and Port + number of computers * number of users/computer)
+**Oprional parameter** (50000 by default). It is the first port to be used. (all ports will be used between _Port_ and _Port + number of computers * number of users/Computer_ - 1)
 
 ## Running PESTO
