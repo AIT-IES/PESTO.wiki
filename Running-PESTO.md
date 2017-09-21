@@ -142,3 +142,12 @@ To be able to **connect to shared drive** and to have the proper **rights** on t
 **Oprional parameter** (50000 by default). It is the first port to be used. (all ports will be used between _Port_ and _Port + number of computers * number of users/Computer_ - 1)
 
 ## Running PESTO
+
+To be able to run **PESTO**, following steps need to be prepared:
+
+* [[Installation|Installation]]
+* **list of Clients** written in a json file
+* _**TASKS**_ written in a json file
+* **Resources** (and Results) **Directory** must be created
+* **all files** needed by the _TASKS_ must be copied to the _Resources Directory_ (_PESTO.json_)
+
