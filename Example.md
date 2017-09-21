@@ -73,3 +73,8 @@ If the [[Installation|Installation]] of **PESTO** was successful, you can try th
 ### Results
 
 If the example was succesful you will get a Directory _example-Results_ created on the shared drive. The contents of this Results Directory will be 10 files (_resultX.txt_), a file called _tasks_error_in_execution_ (it contains the two tasks _"exampl.bat result11"_ and _"xample.bat result12"_) and logfiles for all Clients and the Master.
+
+If the example wasnt successful, you can find **logfiles** in the **Results Directory** (or if the connection to the shared drive didn't work, the logfiles will be found on the **Clients** -> _PESTO-Client\LOGFILES_). 
+With the information written in the logfiles and to the output of PESTO, it should be possible to find the error.
+
+For more hints read [[Troubleshooting|Troubleshooting]]
