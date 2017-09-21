@@ -48,47 +48,34 @@ It has the same effect as before.
 
 ### Working Directory
 
-The working directory must be a path on the Clients. If it doesnt exists it will be created (and at the end of the simulation it will be deleted if its possible). This is the directory in which the simulation will run.
+The working directory must be a **path on the Clients**. If it doesnt exist, it will be created (and after finishing the simulation, it will be deleted(if possible)). This is the _"current working directory"_ of the simulation.
 
-In case of running a simulation on more Windows users, all users will have an own working directory -> Working Directory\MyUserX (X is for the number of the user). 
+In case of running a simulation with more Windows users, all users will have an **own working Directory** -> Working Directory\MyUserX (X is for the number of the user). (Working Directory must be **accessible for all** users)
 
-If the working directory must be given in the task somehow ->
+If the task contains the working directory ->
 
     scriptToRun ... ... ... pathofWorkingDirectory ... ...
 
-In case of more users the task will be changed automated to ->
+In case of more users the task will be changed (**by PESTO**) to ->
 
     scriptToRun ... ... ... pathofWorkingDirectory\MyUserX ... ...
 
 The purpose of the working directory shortly:
 
-* resources from Resources Directory will be copied to Working Directory
-* running simulation in Working Directory
-* copy results from Working Directory to Results Directory
+* resources from Resources Directory will be **copied to Working Directory**
+* **running simulation _in_ Working Directory**
+* **copy results from Working Directory** to Results Directory
 
-some examples for passing the Working Directory:
-
-    C:\WorkingDirectory
-
-Correct for one and for more Windows users too. (C:\ reachable for all)
-
-    R:\
-
-Correct for all cases if R:\ is reachable. (an error will occur that Working Directory cant be deleted but its not really a Problem (the Containment will be deleted))
-
-    C:\users\User1\workingdir....
-
-Not correct for more users -> just User1 can reach it!
 
 ### Resources Directory
 
-This directory has to be on a shared drive and it contains all the files necessary to the simulation.
+This directory has to be **placed on a shared drive** and it **contains all the files**, necessary to the simulation.
 
-The relative path to the shared drive needs to be passed to the program. 
+The relative path to the shared drive needs to be passed to PESTO. 
 
-For example if the Resources Directory is:
+For example, if the Resources Directory:
 
-    X:\Resources
+    SHAREDDRIVE:\Resources
 
 you need to pass:
 
@@ -100,12 +87,24 @@ or
 
 #### JSON file
 
-If u need to make changes to the System Variables, you can do that by placing a json file in the Resources Directory. 
-The json file must have the name data.json and has to have the form:
+It is possible **making changes in the System Variables**, you can do that by placing a json file in the Resources Directory. 
+The json file must be named PESTO.json.
 
-BILD
+_PESTO.json_:
 
-PATH and abc are the System Variables the other lines the new contents (if the Variable exists, the new content will be appended to it, if it doesnt exists it will be created)
+    {
+    "PATH":
+     [
+     "C:\\somepath"
+     ],
+    "abc":
+     [
+     "xyz",
+     "ijk"
+     ]
+    } 
+
+_PATH_ and _abc_ are the System Variables, the others (_"C:\\somepath"_, _"xyz"_ and _"ijk"_), the new contents (if the Variable exists, the new content will be appended to it, if it doesnt, it will be created)
 
 
 ### Results Directory
