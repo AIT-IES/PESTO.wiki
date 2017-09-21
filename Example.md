@@ -57,7 +57,7 @@ If the [[Installation|Installation]] of **PESTO** was successful, you can try th
 * **Copy** _example-Resources_ to the **shared drive** (with or without PESTO.json)
 * **Copy** _clients.json_ and _tasks.json_ to the master (accessible for PESTO)
 * **Change** the clients in _clients.json_ to your **own Clients** (dont change anything in _tasks.json_)
-* you can create a **Result Directory** on the shared drive (not necessary, if not, it will be created atumatically)
+* you can create a **Result Directory** on the shared drive (not necessary, if not, it will be created automatically)
 * **RUN PESTO** from _Command Line_:
 
 (Working Directory will be created if it doesnt exist and will be deleted if can be..)
