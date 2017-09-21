@@ -128,7 +128,11 @@ The folder **PESTO-master** should be placed on the **Master** computer. The pat
 
 ## Step VII: Shared drive settings
 
-the Administrator account on the master must be an owner of the shared drive -> Need to pass just one Password.
+The **Administrator account** on the master must be an **owner of the shared drive** 
+*  doesn't need to pass username and password of an owner of the shared drive
+* the **password** for the **Administrator account** must be passed anyway 
+* (all Administrator accounts must have the same password) 
+
 (genaue Beschreibung kann ich leider nur später)
 
 ## Step VIII (optional): Test PsExec
