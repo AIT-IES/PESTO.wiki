@@ -104,29 +104,29 @@ _PESTO.json_:
      ]
     } 
 
-_PATH_ and _abc_ are the System Variables, the others (_"C:\\somepath"_, _"xyz"_ and _"ijk"_), the new contents (if the Variable exists, the new content will be appended to it, if it doesnt, it will be created)
+_PATH_ and _abc_ are the System Variables, the others (_"C:\\somepath"_, _"xyz"_ and _"ijk"_), the new contents. (if the Variable exists, the new content will be appended to it, if it doesnt, it will be created)
 
 
 ### Results Directory
 
-The Results Directory (just like the Resources Directory) must be placed on the shared drive. It doesnt need to exist, it will be created if it doesnt. (i recommend to create it before starting a simulation.. if two Clients check in the same time if it exists and its not, the two client will try both to create it -> eror will occur for one of them)
+The Results Directory (just like the Resources Directory) **must be placed on the shared drive**. It doesnt need to exist, it will be created if it doesnt. (creating before running PESTO is recommended)
 
-The path to Results Directory must be passed relative to shared drive (just like the Resources Directory)
+The path to Results Directory must be passed relatively to shared drive (just like the Resources Directory)
 
-At the end of the simulation all the results and all the logfiles (one from each Client and one from the Master) will be copied to this directory.
+At the end of the simulation all the results and all the logfiles will be copied to this directory.
 
 ### Shared Drive
 
-To transfer data between the Master and the Clients you need to use a shared drive. All shared drives have a Network Path (something like this: \\computername\letter). You can pass your shared drive to PESTO by using this Network Path. 
-On Windows, shared drives have a limitation in the number of connections (on Windows 7 its 20 connections), every user connected to the drive counts as a connection (so for example you can use 20 computers with 1 user or 5 computers with 4 users...)
+To transfer data between the Master and the Clients you need to use a **shared drive**. You can **pass** the **shared drive to PESTO by using its Network Path**. 
+On Windows, shared drives have a **limitation** of the number of connections (on Windows 7 its 20 connections), **every user** connected to the drive counts as **one connection** (so for example you can use 20 computers with 1 user or 5 computers with 4 users on Windows 7...)
 
-The shared drive should be owned by the Master (it checks if the Resources Directory exists)
+The **Masters Administrator account** must be an **owner of the shared drive** 
 
-U can check and close the connections of your shared drive from the machine, where it was created:
+It is possible to check and close the connections of the shared drive from the Master:
 
-right click on Computer -> Manage -> Shared Folders -> Sessions
+right click on _Computer -> Manage -> Shared Folders -> Sessions_
 
-PESTO creates connections and deletes them at the end.
+PESTO creates connections and deletes them after finishing the Simulation.
 
 (if you use PESTO with 20 Clients, the Master wont be able to copy its logfile to the Results Directory on the shared drive -> reached Limit, the logfile will be saved to the PESTO-master folder with the current time unformatted (logfile_mastertime.time()))
 
