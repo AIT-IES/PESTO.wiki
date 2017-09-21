@@ -28,8 +28,7 @@ To be able to run **PESTO**, following steps need to be prepared:
 
     python ..\PESTO-master\master.py <path to Clients.json> <Working Directory> <Resources Directory> <Results Directory> <shared drive> <TASKS> <password> <number of Windows users>(optional) <port>(optional) 
 
-
-In the following, all parameters will be described.
+Click [[here|Example]] for an example.
 
 ## Input Parameters
 
