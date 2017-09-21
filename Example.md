@@ -30,11 +30,13 @@ _tasks.json_:
      "example.bat result7",
      "example.bat result8",
      "example.bat result9",
-     "example.bat result10"
+     "example.bat result10",
+     "exampl.bat result11",
+     "xample.bat result12" 
      ]
     }
 
-In this file you can find the tasks. All task has the same format, calls _example.bat_ and has the parameter for the name of the output file.
+In this file you can find the tasks. All task has the same format, calls _example.bat_ and has the parameter for the name of the output file. (the last two have mistakes)
 
 _PESTO.json_ is a jsonfile to change _System Variables_. In this case, we dont need it, but you can run a test with and without it, to see the differences (if there is a json file, you can read about the changes in the logfiles, if there is no json file, the logfiles tell that no _System Variables_ were changed)
 
@@ -70,4 +72,4 @@ If the [[Installation|Installation]] of **PESTO** was successful, you can try th
 
 ### Results
 
-If the example was succesful you will get a Directory _example-Results_ created on the shared drive. The contents of this Results Directory will be 10 files (_resultX.txt_) and logfiles for all Clients and the Master.
+If the example was succesful you will get a Directory _example-Results_ created on the shared drive. The contents of this Results Directory will be 10 files (_resultX.txt_), a file called _tasks_error_in_execution_ (it contains the two tasks _"exampl.bat result11"_ and _"xample.bat result12") and logfiles for all Clients and the Master.
