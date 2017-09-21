@@ -1,8 +1,8 @@
 ### PESTO-example
-As a simple example we can **execute** tasks on the Clients, calling a **Batch file**. 
+As a simple example, we can **execute** tasks on the Clients, calling a **Batch file**. 
 The **Batch file** has one parameter, the output file name.
 
-The folder **PESTO-example** contains two files (_tasks.json_ and _clients.json_= and a directory (_example-Resources_, with _example.bat_ and _PESTO.json_)
+The folder **PESTO-example** contains two files (_tasks.json_ and _clients.json_) and a directory (_example-Resources_, with _example.bat_ and _PESTO.json_)
 
 _clients.json_:
 
