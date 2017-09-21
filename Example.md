@@ -62,12 +62,12 @@ If the [[Installation|Installation]] of **PESTO** was successful, you can try th
 
 (Working Directory will be created if it doesnt exist and will be deleted if can be..)
 
-#### One Windows user per Client
+#### One Windows user per Computer
     python ..\PESTO-master\master.py ..\clients.json <path to Working Directory on Client> example-Resources example-Results \\shared\drive ..\tasks.json <administrator Password>
 
-#### More Windows users per Client
+#### More Windows users per Computer
     python ..\PESTO-master\master.py ..\clients.json <path to Working Directory on Client> example-Resources example-Results \\shared\drive ..\tasks.json <administrator Password> 3
 
 ### Results
 
-If the example was succesful you will get a Directory _example-Results_ created on the shared drive. The Contents of this Results Directory will be 10 files (_resultX.txt) and logfiles for all Client and the master.
+If the example was succesful you will get a Directory _example-Results_ created on the shared drive. The contents of this Results Directory will be 10 files (_resultX.txt_) and logfiles for all Clients and the Master.
