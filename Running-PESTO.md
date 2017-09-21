@@ -134,7 +134,7 @@ At the end of the simulation all the results and all the logfiles will be copied
 To transfer data between the Master and the Clients you need to use a **shared drive**. You can **pass** the **shared drive to PESTO by using its Network Path**. 
 On Windows, shared drives have a **limitation** of the number of connections (on Windows 7 its 20 connections), **every user** connected to the drive counts as **one connection** (so for example you can use 20 computers with 1 user or 5 computers with 4 users on Windows 7...)
 
-The **Masters Administrator account** must be an **owner of the shared drive** 
+The **Masters Administrator account** must have **full control over the shared drive** 
 
 It is possible to check and close the connections of the shared drive from the Master:
 
