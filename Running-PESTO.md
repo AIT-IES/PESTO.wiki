@@ -13,6 +13,21 @@ In this section you can learn about using **PESTO**. If your computers wasn't in
 * _number of Windows users_ (**optional**)
 * the first _port_ (**optional**)
 
+## Running PESTO
+
+To be able to run **PESTO**, following steps need to be prepared:
+
+* [[Installation|Installation]]
+* **list of Clients** written in a json file
+* _**TASKS**_ written in a json file
+* **Resources** (and Results) **Directory** must be created
+* **all files** needed by the _TASKS_ must be copied to the _Resources Directory_ (_PESTO.json_)
+
+**PESTO** can be executed from a _Command Line_ (or from any scripts).
+
+
+    python ..\PESTO-master\master.py <path to Clients.json> <Working Directory> <Resources Directory> <Results Directory> <shared drive> <TASKS> <password> <number of Windows users>(optional) <port>(optional) 
+
 
 In the following, all parameters will be described.
 
@@ -140,14 +155,3 @@ To be able to **connect to shared drive** and to have the proper **rights** on t
 ### Port
 
 **Oprional parameter** (50000 by default). It is the first port to be used. (all ports will be used between _Port_ and _Port + number of computers * number of users/Computer_ - 1)
-
-## Running PESTO
-
-To be able to run **PESTO**, following steps need to be prepared:
-
-* [[Installation|Installation]]
-* **list of Clients** written in a json file
-* _**TASKS**_ written in a json file
-* **Resources** (and Results) **Directory** must be created
-* **all files** needed by the _TASKS_ must be copied to the _Resources Directory_ (_PESTO.json_)
-
