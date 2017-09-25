@@ -165,3 +165,29 @@ To be able to **connect to shared drive** and to have the proper **rights** on t
 ### Port
 
 **Optional parameter** (50000 by default). It is the first port to be used. (all ports will be used between _Port_ and _Port + number of computers * number of users/Computer_ - 1)
+
+### PESTO-Client_path
+
+The directory **PESTO-client** must be placed on all clients on the same path. 
+
+The **parameter** _pesto-client_path_ must be the path to **PESTO-cleint**.
+
+### System variables
+
+It is possible to make changes in the **system variables** locally. You can **add new system variables** or **append a new value to an existing variable**
+
+Under the **keyword** _system variables_ in the _.json_file you can add a new dictionary with the **system variables**:
+
+    "system variables":
+    {
+    "path":
+     [
+     "path1",
+     "path2"
+     ],
+     "abc":
+     [
+     "xyz",
+     "ijk"
+     ]
+    }
