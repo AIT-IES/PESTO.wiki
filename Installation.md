@@ -4,7 +4,7 @@ It was written in [python](https://www.python.org/) and uses [PsTools](https://t
 
 Installing **PESTO**:
 * **Step I:** install **python3** for all users and add it to the **System PATH**
-* **Step II:** download **PsTools** to all of your computers and add it to the **SystemPATH**
+* **Step II:** download **PsTools** to all of the computers and add it to the **SystemPATH**
 * **Step III:** activate the **Administrator account** for all of your computers
 * **Step IV:** change all **Administrator passwords** to a common one
 * **Step V:** **Firewall** settings
