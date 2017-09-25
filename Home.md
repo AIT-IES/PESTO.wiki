@@ -51,4 +51,4 @@ To see how **PESTO** works, you can run a simple [[example|Example]], executing 
 
 # Troubleshooting
 
-There are several Errors possible while running **PESTO**. We were trying to collect some/most of them with possible [[solutions|Troubleshooting]]. 
+There are several possible errors while running **PESTO**. We were trying to collect some/most of them with possible [[solutions|Troubleshooting]]. 
