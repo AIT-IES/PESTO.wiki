@@ -14,6 +14,26 @@ In this section you can read about how to use **PESTO**. If your computers wasn'
 * _number of Windows users_ (**optional**)
 * the first _port_ (**optional**)
 
+## Running PESTO
+
+**PESTO** accepts as argument a simple _.json_ file with the **Parameters** listed before.
+To be able to run **PESTO**, following steps need to be prepared:
+
+* [[Installation|Installation]]
+* **Parameters** must be defined in a _.json_ file
+* **Resources Directory** must be created
+* **all files** needed by the _TASKS_ must be copied to the _Resources Directory_ 
+
+**PESTO** can be executed from a _Command Line_ (or from any scripts).
+
+
+    python ..\PESTO-master\master.py <settings -> path of the .json file>
+
+Click [[here|Example]] for an example.
+
+## Settings file
+
+Every parameter must be written in a _.json_file, in the form of a **python dictionary**, under a **predefined keyword**.
 _.JSON_ files can be created by using a library, created for this pupose or by hand. If doing it "by hand", the file should be formatted like this:
 
     {
@@ -45,27 +65,6 @@ _.JSON_ files can be created by using a library, created for this pupose or by h
     "windows users": <number of Windows users>,
     "port": <first port>
     }
-
-## Running PESTO
-
-**PESTO** accepts as argument a simple _.json_ file with the **Parameters** listed before.
-To be able to run **PESTO**, following steps need to be prepared:
-
-* [[Installation|Installation]]
-* **Parameters** must be defined in a _.json_ file
-* **Resources Directory** must be created
-* **all files** needed by the _TASKS_ must be copied to the _Resources Directory_ 
-
-**PESTO** can be executed from a _Command Line_ (or from any scripts).
-
-
-    python ..\PESTO-master\master.py <settings -> path of the .json file>
-
-Click [[here|Example]] for an example.
-
-## Settings file
-
-Every parameter must be written in a _.json_file, in the form of a **python dictionary**, under a **predefined keyword**.
 
 **Keywords**:
 * _clients_ -> list of Clients
