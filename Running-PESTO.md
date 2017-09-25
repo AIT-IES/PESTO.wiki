@@ -86,7 +86,7 @@ _.JSON_ files can be created by using a library, created for this pupose or by h
 If the Client computer can be pinged by ist name, it can be used in this list instead of the IP-address.
 The **list of Clients** must be written in the _Settings_ file, under the **keyword**:
 
-_**clients**_
+_clients_
 
     {
     "clients":
@@ -95,21 +95,6 @@ _**clients**_
      "127.0.0.0"
      ]
     }
-
-This is a short example for two Clients, _"client1"_ and _"127.0.0.0"_. The keyword _"clients"_ can be anything, you can even use more keywords:
-
-    {
-    "client1":
-     [
-     "client1"
-     ],
-    "client2":
-     [
-     "127.0.0.0"
-     ]
-    }
-
-It has the same effect as before.
 
 ### Working Directory
 
@@ -129,14 +114,14 @@ The purpose of the working directory shortly:
 
 * resources from Resources Directory will be **copied to Working Directory**
 * **running simulation _in_ Working Directory**
-* **copy results from Working Directory** to Results Directory
+* **results will be copied from Working Directory** to Results Directory
 
 
 ### Resources Directory
 
 This directory has to be **placed on a shared drive** and it **contains all the files**, necessary to the simulation.
 
-The relative path to the shared drive needs to be passed to PESTO. 
+The **relative** path to the shared drive needs to be passed to PESTO. 
 
 For example, if the Resources Directory:
 
@@ -146,44 +131,19 @@ you need to pass:
 
     Resources          
 
-or
-
-    \Resources
-
-#### JSON file
-
-It is possible **making changes in the System Variables**, you can do that by placing a json file in the Resources Directory. 
-The json file must be named PESTO.json.
-
-_PESTO.json_:
-
-    {
-    "PATH":
-     [
-     "C:\\somepath"
-     ],
-    "abc":
-     [
-     "xyz",
-     "ijk"
-     ]
-    } 
-
-_PATH_ and _abc_ are the System Variables, the others (_"C:\\somepath"_, _"xyz"_ and _"ijk"_), the new contents. (if the Variable exists, the new content will be appended to it, if it doesnt, it will be created)
-
 
 ### Results Directory
 
-The Results Directory (just like the Resources Directory) **must be placed on the shared drive**. It doesnt need to exist, it will be created if it doesnt. (creating before running PESTO is recommended)
+The Results Directory (just like the Resources Directory) **must be placed on the shared drive**. It doesnt need to exist, it can be created by **PESTO**.
 
 The path to Results Directory must be passed relatively to shared drive (just like the Resources Directory)
 
-At the end of the simulation all the results and all the logfiles will be copied to this directory.
+All results will be copied here.
 
 ### Shared Drive
 
-To transfer data between the Master and the Clients you need to use a **shared drive**. You can **pass** the **shared drive to PESTO by using its Network Path**. 
-On Windows, shared drives have a **limitation** of the number of connections (on Windows 7 its 20 connections), **every user** connected to the drive counts as **one connection** (so for example you can use 20 computers with 1 user or 5 computers with 4 users on Windows 7...)
+To transfer data between the Master and the Clients you need to use a **shared drive**. You can **pass** the shared drive to PESTO by using its **Network Path**. 
+On Windows, shared drives have a **limitation** in the number of connections (on Windows 7 its 20 connections), **every user** connected to the drive counts as **one connection** (so for example you can use 20 computers with 1 user or 5 computers with 4 users on Windows 7...)
 
 The **Masters Administrator account** must have **full control over the shared drive** 
 
@@ -191,7 +151,7 @@ It is possible to check and close the connections of the shared drive from the M
 
 right click on _Computer -> Manage -> Shared Folders -> Sessions_
 
-PESTO creates connections and deletes them after finishing the Simulation.
+PESTO **creates** connections and **deletes** them after finishing the Simulation.
 
 
 ### Administrator Password
@@ -204,4 +164,4 @@ To be able to **connect to shared drive** and to have the proper **rights** on t
 
 ### Port
 
-**Oprional parameter** (50000 by default). It is the first port to be used. (all ports will be used between _Port_ and _Port + number of computers * number of users/Computer_ - 1)
+**Optional parameter** (50000 by default). It is the first port to be used. (all ports will be used between _Port_ and _Port + number of computers * number of users/Computer_ - 1)
