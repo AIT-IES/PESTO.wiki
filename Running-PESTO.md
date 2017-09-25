@@ -36,7 +36,18 @@ Click [[here|Example]] for an example.
 Every parameter must be written in a _.json_file, in the form of a **python dictionary**, under a **predefined keyword**.
 
 **Keywords**:
-* _pesto-client_path_
+* _clients_ -> list of Clients
+* _working directory_ -> working directory of the Tasks
+* _resources directory_ -> directory with all resources, needed by the Tasks
+* _results directory_ -> directory, where the results will be copied
+* _shared drive_ -> shared drive with the results and resources directories
+* _adminpassword_ -> password to the Administrator accounts
+* _tasks_ -> list of Tasks to be executed
+* _system variables_ (optional) -> changes in the system variables, if needed
+* _windows users_ (optional) -> number of Windows users per Computer
+* _port_ (optional) -> first port to be used (50000 by default)
+* _pesto-client_path_ -> path to the PESTO-client directory on the Clients 
+
 ## Input Parameters
 
 ### List of Clients
