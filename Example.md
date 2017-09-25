@@ -22,13 +22,14 @@ _settings.json_:
     "pesto-client_path": "C:\\",
     "clients":
      [
-     "bence-client1"
+     "your_client1",
+     "your_client2"
      ],
-    "working directory": "C:\\WorkingDirectory",
+    "working directory": <working directory>,
     "resources directory": "example-Resources",
     "results directory": "example-Results",
-    "shared drive": "\\\\bence-master\\x",
-    "adminpassword": "password",
+    "shared drive": <network path>,
+    "adminpassword": <password>,
     "tasks":
      [
      "example.bat result1",
