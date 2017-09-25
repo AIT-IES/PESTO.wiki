@@ -56,16 +56,17 @@ If the [[Installation|Installation]] of **PESTO** was successful, you can try th
 * **copy** _settings.json_ to the master 
 * **change** the _clients_ in _settings.json_ to your **own Clients**
 * **change** _working directory_ to your Working Directory (it will be created and deleted, could be for example: C:\WorkingDirectory)
-
+* **change** _pesto-client_path_ to the path **PESTO-client** was placed
+* **change** _shared drive_ to the network path of your shared drive (for example: \\\\master-computer\\x)
+* **change** _adminpassword_ to the password of your Administrator account
 * **RUN PESTO** from _Command Line_:
 
     python ..\master.py ..\settings.json
 
 ### Results
 
-If the example was succesful you will get a Directory _example-Results_ created on the shared drive. The contents of this Results Directory will be 10 files (_resultX.txt_), a file called _tasks_error_in_execution_ (it contains the two tasks _"exampl.bat result11"_ and _"xample.bat result12"_) and logfiles for all Clients and the Master.
+If the example was succesful you will get a Directory _example-Results_ created on the shared drive. The contents of this Results Directory will be 10 files (_resultX.txt_), a file called _tasks_error_in_execution_ (it contains the two tasks _"exampl.bat result11"_ and _"xample.bat result12"_) and logfiles for all Clients and the Master. In the logfiles you can find information about the whole process, inclusive error messages.
 
-If the example wasnt successful, you can find **logfiles** in the **Results Directory** (or if the connection to the shared drive didn't work, the logfiles will be found on the **Clients** -> _PESTO-Client\LOGFILES_). 
-With the information written in the logfiles and to the output of PESTO, it should be possible to find the error.
+If the example wasnt successful, look up the procedure in the logfiles (the logfiles can be found in the _example-Results_ directory or if the connection to the shared drive didn't work, the logfiles will be found on the **Clients** -> _PESTO-Client\LOGFILES_). 
 
 For more hints read [[Troubleshooting|Troubleshooting]]
