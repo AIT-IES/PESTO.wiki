@@ -4,8 +4,8 @@ It was written in [python](https://www.python.org/) and uses [PsTools](https://t
 
 Installing **PESTO**:
 * **Step I:** install **python3** for all users and add it to the **System PATH**
-* **Step II:** download **PsTools** to all of the computers and add it to the **SystemPATH**
-* **Step III:** activate the **Administrator account** for all of your computers
+* **Step II:** download **PsTools** to all of the computers and add it to the **System PATH**
+* **Step III:** activate the **Administrator account** on all of the computers
 * **Step IV:** change all **Administrator passwords** to a common one
 * **Step V:** **Firewall** settings
 * **Step VI:** copy **PESTO** to the computers
@@ -15,7 +15,7 @@ Installing **PESTO**:
 Steps **III, IV** and **V** can be performed automated by **running** _**PESTO**\initialization.bat_ **as administrator** on all computers.
  
 ## Step I: Installing Python
-To run **PESTO**, **python3** needs to be installed on all of your computers.
+To run **PESTO**, **python3** needs to be installed on all of the computers.
 You can download the latest version of **python** [here](https://www.python.org/downloads/windows/).
 
 After downloading it, run the installer and tag: _Add Python 3.X to PATH_
@@ -30,12 +30,12 @@ und noch ein
 
 ## Step II: Installing PsExec
 
-If **PESTO** will be used with **more** Windows users on a computer, **PsExec** must be "installed" on all computers. In case of just **one** Windows user, installing **PsExec** just on the **Master** is enough.
+**PESTO-master** uses **PsExec** to execute **PESTO-client**, **PSKill** to _kill_ all processes ran by **PSExec** (stops previous simulations on Clients) **PESTO-client** uses **PsExec** to execute the tasks as an other user.
 
 **PsTools** can be downloaded [here](https://technet.microsoft.com/de-de/sysinternals/bb897553.aspx).
-After **PsTools** was downloaded, **PsExec** must be installed on the computer. That means its path needs to be added to the **System PATH**.
+After **PsTools** was downloaded, **PsExec** an **PsKill** must be installed on the computer. That means, its path needs to be added to the **System PATH**.
 
-(For example you copy the folder **PsTools** to _C:\_ and add the path _C:\PsTools_ to **System PATH**. (pstools doesnt need to be copied to C:\ , but its path should be accessible for all users))
+(For example you copy the folder **PsTools** to _C:\_ and add the path _C:\PsTools_ to **System PATH**. (**PsTools** needs to be accessible for all users)
 
 ### Add path to System PATH
 
@@ -52,9 +52,9 @@ Append the following to the _Variable value_:
     ;pathtoPsTools
 
 ## Step III: Activating the Administrator account
-**PsExec** executes commands remotely as **THE Administrator**. On the Master you need the Administrator account activated because **PsExec** needs to be ran as **Administrator**. (there are differences between a user with administrator rights and the Administrator, if you run a command line as administrator and call psexec for remote execution it wont work in some cases, but if you run a simple command line (as any user) and call psexec with the 'runas /user:administrator' it will work, because the runas command calls the Administrator account)  
+**PsExec** executes commands remotely as **THE Administrator**. On the Master you need the Administrator account activated because **PsExec** needs to be ran as **Administrator**. (there are differences between a user with administrator rights and the Administrator, if you run a command line as administrator and call psexec for remote execution it wont work, but if you run a simple command line (as any user) and call psexec with the 'runas /user:administrator' it will work, because the runas command calls the Administrator account)  
 
-On the Clients you need the Administrator account to let PsExec execute commands as Administrator. (creating Windows users needs Administrator rights..)
+On the Clients you need the Administrator account to let PsExec execute commands as Administrator. 
 
 ### Check Administrator account
 
@@ -72,7 +72,7 @@ To activate the Administrator account type in the _Command Line_ (**ran as Admin
 
 ## Step IV: Change Password for Administrator
 
-The **Administrator account** needs to be password protected, so if it is activated you should change the password to be sure of it.
+The **Administrator account** needs to be password protected, if it is activated, the Password should be changed to a common one for all computers.
 **All of the computers** must have the **same password**. There are more ways to change the **password**, for example from the _Control Panel_ or from the _Command Line_.
 
 ### Change Password from the Control Panel
@@ -98,7 +98,7 @@ If you do so, you can type the password **hidden** (and the command line will as
 
 This step must be performed on **all of the Clients**, but **not** necessery for the **Master**.
 
-To make a **connection** with **PsExec** possible, the _File and Printer Sharing_ and the _Remote Service Management_ must be **enabled on all Clients Firewall**. (without enabling Remote Service Management PsExec could work, but the time, building up a connection, would arise to 10 - 30 sec) 
+To make a **connection** with **PsExec** possible, the _File and Printer Sharing_ and the _Remote Service Management_ must be **enabled on all Clients Firewalls**. (without enabling Remote Service Management PsExec could work, but the time, building up a connection, would arise to 10 - 30 sec) 
 
 ### Change Firewall Settings from Control Panel
 
@@ -120,11 +120,11 @@ To do the same, type the following (for each group) in the _Command Line_ (**ran
 
 ## Step VI: Copy PESTO to the computers
 
-**PESTO** contains the folders **PESTO-master** and **PESTO-client**. The folder **PESTO-client** must be copied to all the **Clients**, placed on the _C:\_ Directory -> _C:\PESTO-client_. (The master computer must know the path to the client to execute it.)
+**PESTO** contains the folders **PESTO-master** and **PESTO-client**. The folder **PESTO-client** must be copied to all the **Clients**, to the **same directory**. (**PESTO-client** must be accessible for all Windows users!)
 
 Bild (C:\ mit client)
 
-The folder **PESTO-master** should be placed on the **Master** computer. The path of **PESTO-master** is not important, it can be copied anywhere.
+The folder **PESTO-master** should be placed on the **Master** computer. 
 
 ## Step VII: Shared drive settings
 
@@ -135,7 +135,15 @@ The **Administrator account** on the master must have **full control over the sh
 
 To add the **Administrator account full control over the shared drive**:
 
-_Computer -> Shared drive_ 
+Right click on: _Computer -> Shared drive_ 
+
+Open: _Properties_
+
+At tab _Security_ click on (To Change permissions, click Edit) _edit_
+
+Group or user names: _Add_
+
+Add the **Administrator**.
 
 ## Step VIII (optional): Test PsExec
 
