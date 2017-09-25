@@ -1,6 +1,6 @@
 ## General Information
 
-In this section you can learn about using **PESTO**. If your computers wasn't initialized before, you can do that now, by reading [[this description|Installation]]. 
+In this section you can read about how to use **PESTO**. If your computers wasn't initialized before, you can do that now, by following [[this description|Installation]]. 
 
 **Parameters:**
 * list of **Client computers**
@@ -9,19 +9,20 @@ In this section you can learn about using **PESTO**. If your computers wasn't in
 * _results directory_
 * **shared drive**
 * _**TASKS**_
-* _password_
+* _Administrator password_
+* _Path_ to **PESTO-Client**
 * _number of Windows users_ (**optional**)
 * the first _port_ (**optional**)
 
 ## Running PESTO
 
+**PESTO** accepts as argument a simple _.json_ file with the **Parameters** listed before.
 To be able to run **PESTO**, following steps need to be prepared:
 
 * [[Installation|Installation]]
-* **list of Clients** written in a json file
-* _**TASKS**_ written in a json file
-* **Resources** (and Results) **Directory** must be created
-* **all files** needed by the _TASKS_ must be copied to the _Resources Directory_ (_PESTO.json_)
+* **Parameters** must be defined in a _.json_ file
+* **Resources Directory** must be created
+* **all files** needed by the _TASKS_ must be copied to the _Resources Directory_ 
 
 **PESTO** can be executed from a _Command Line_ (or from any scripts).
 
