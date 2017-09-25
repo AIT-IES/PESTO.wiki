@@ -5,7 +5,7 @@ PESTO - Parallel Execution Simulation Tool - was developed at AIT-IES with the p
 
 **PESTO** was written in **python3** for **Windows** and uses [**PsExec**](https://docs.microsoft.com/en-us/sysinternals/downloads/psexec) (and [**PsKill**](https://docs.microsoft.com/en-us/sysinternals/downloads/pskill)) from [**PsTools**](https://docs.microsoft.com/en-us/sysinternals/downloads/pstools)
 
-**PsTools** requires being the Administrator, not simple being a user with administrator rights, the Administrator account must be activated and you must have the rights to use it.
+**PsTools** require being the Administrator, not simple being a user with administrator rights, the Administrator account must be activated and you must have the rights to use it.
 
 # Installation
 Before using **PESTO** you need to "install" it. 
@@ -51,3 +51,4 @@ To see how **PESTO** works, you can run a simple [[example|Example]], executing 
 
 # Troubleshooting
 
+There are several Errors possible while running **PESTO**. We were trying to collect some/most of them with a possible [[solutions|Troubleshooting]]. 
