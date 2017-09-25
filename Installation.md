@@ -1,6 +1,6 @@
 ## General Information
 **PESTO** is a tool to execute tasks parallel on different computers, on **Windows**. (tested on Windows 7)
-It was written in [python](https://www.python.org/) and uses [PsTools](https://technet.microsoft.com/de-de/sysinternals/pstools.aspx) to send tasks between computers. 
+It was written in [python](https://www.python.org/) and uses [PsTools](https://docs.microsoft.com/en-us/sysinternals/downloads/pstools) to send tasks between computers. 
 
 Installing **PESTO**:
 * **Step I:** install **python3** for all users and add it to the **System PATH**
