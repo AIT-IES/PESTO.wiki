@@ -3,7 +3,7 @@ Welcome to the PESTO wiki!
 # About
 PESTO - Parallel Execution Simulation Tool - was developed at AIT-IES with the purpose, **executing simulations parallel**, distributed on more computers, with interacting just one of theese computers (the Master).
 
-**PESTO** was written in **python3** for **Windows** and uses [**PsExec**](https://docs.microsoft.com/en-us/sysinternals/downloads/psexec) (and **PsKill**) from **PsTools**
+**PESTO** was written in **python3** for **Windows** and uses [**PsExec**](https://docs.microsoft.com/en-us/sysinternals/downloads/psexec) (and [**PsKill**](https://technet.microsoft.com/de-de/sysinternals/pskill.aspx)) from **PsTools**
 
 # Installation
 Before using **PESTO** you need to "install" it. 
