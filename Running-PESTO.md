@@ -14,7 +14,7 @@ In this section you can read about how to use **PESTO**. If your computers wasn'
 * _number of Windows users_ (**optional**)
 * the first _port_ (**optional**)
 
-_.JSON_ files can be created by using a library, created for this pupose. If doing it "by hand", the file should be formatted like this:
+_.JSON_ files can be created by using a library, created for this pupose or by hand. If doing it "by hand", the file should be formatted like this:
 
     {
     "pesto-client_path": "C:\\",
