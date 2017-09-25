@@ -63,6 +63,10 @@ If the [[Installation|Installation]] of **PESTO** was successful, you can try th
 
     python ..\master.py ..\settings.json
 
+For the **first time PESTO** will be asking for the **Administrator password two times**. (once for **PsExec** and once for **PsKill**)
+
+If you want to run the _example_ with more Windows users, change _windows users_ in the _.json_ file to an other number. (len(clients) * Windows users <= 20)
+
 ### Results
 
 If the example was succesful you will get a Directory _example-Results_ created on the shared drive. The contents of this Results Directory will be 10 files (_resultX.txt_), a file called _tasks_error_in_execution_ (it contains the two tasks _"exampl.bat result11"_ and _"xample.bat result12"_) and logfiles for all Clients and the Master. In the logfiles you can find information about the whole process, inclusive error messages.
