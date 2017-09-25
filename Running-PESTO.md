@@ -191,3 +191,7 @@ Under the **keyword** _system variables_ in the _.json_file you can add a new di
      "ijk"
      ]
     }
+
+_path1_ and _path2_ will be added to the **system variable** _PATH_.
+
+A new **system variable** _abc_ will be crated, the values _xyz_ and _ijk_ will be added to it.
