@@ -14,6 +14,49 @@ In this section you can read about how to use **PESTO**. If your computers wasn'
 * _number of Windows users_ (**optional**)
 * the first _port_ (**optional**)
 
+_.JSON_ files can be created by using a library, created for this pupose. If doing it "by hand", the file should be formatted like this:
+
+    {
+    "pesto-client_path": "C:\\",
+    "clients":
+     [
+     "bence-client1"
+     ],
+    "working directory": "C:\\WorkingDirectory",
+    "resources directory": "Resources",
+    "results directory": "Results",
+    "shared drive": "\\\\bence-master\\x",
+    "adminpassword": "password",
+    "tasks":
+     [
+     "newtest C:\\WorkingDirectory 4000 q testfile.txt",
+     "newtest C:\\WorkingDirectory 4000 w testfile.txt",
+     "newtest C:\\WorkingDirectory 3400 e testfile.txt",
+     "newtest C:\\WorkingDirectory 4000 r testfile.txt",
+     "newtest C:\\WorkingDirectory 3000 t testfile.txt",
+     "newtest C:\\WorkingDirectory 3000 i testfile.txt",
+     "newtest C:\\WorkingDirectory 3000 a testfile.txt",
+     "newtest C:\\WorkingDirectory 3000 s testfile.txt",
+     "newtest C:\\WorkingDirectory 3000 d testfile.txt",
+     "newtest C:\\WorkingDirectory 3000 o testfile.txt"
+     ],
+    "system variables":
+    {
+    "path":
+     [
+     "C:\\TEST\\newTest\\bin\\Debug",
+     "C:\\TEST"
+     ],
+     "abc":
+     [
+     "xyz",
+     "ijk"
+     ]
+    },
+    "windows users": "1",
+    "port": "50000"
+    }
+
 ## Running PESTO
 
 **PESTO** accepts as argument a simple _.json_ file with the **Parameters** listed before.
