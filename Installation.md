@@ -135,15 +135,12 @@ The **Administrator account** on the master must have **full control over the sh
 
 To add the **Administrator account full control over the shared drive**:
 
-Right click on: _Computer -> Shared drive_ 
-
-Open: _Properties_
-
-At tab _Security_ click on (To Change permissions, click Edit) _edit_
-
-Group or user names: _Add_
-
-Add the **Administrator**.
+* Right click on: _Computer -> Shared drive_ 
+* Open: _Properties_
+* At tab _Security_ click on (To Change permissions, click Edit) _edit_
+* Group or user names: _Add_
+* Add the **Administrator**.
+* Change permissions for the **Administrator** to **full control**
 
 ## Step VIII (optional): Test PsExec
 
