@@ -43,6 +43,7 @@ A complete description can be found [[here|Running PESTO]].
 
 # Example
 
+To see how **PESTO** works, you can run a simple [[example|Example]], executing a _batch file_ on the clients, writing files to the _results directory_.
 
 # Troubleshooting
 
