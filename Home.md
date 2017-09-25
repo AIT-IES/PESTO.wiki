@@ -18,6 +18,13 @@ Under the following [[link|Installation]] u can find the complete description to
 
 # Running PESTO
 
+After **PESTO** was installed, there are just few more steps to run it.
+
+* creating a _settings_ file 
+* preparing all **parameters** needed
+    * gdfgf
+    * dfgfdg
+
 
 # Example
 
