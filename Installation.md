@@ -150,15 +150,13 @@ To **test** your computers, you can find folders named **client-test** and **mas
 
 **Open** the file _client.txt_ and **write** your machine names or IP adresses in it (enter separated):
 
-
-
-If client.txt was saved you can run the test by **double-click** on _test.bat_. At the first start it will ask for your Administrator password (on the master Computer). If everything works fine 2 windows should appear. One for the execution and one for the Clients (you can see the output on the picture below, by pressing enter you can see all Clients from your clients.txt list)
-
     client1
     client2
     client3
 
-If the test was successful you should get the output for all Clients:
+If client.txt was saved you can run the test by **double-click** on _test.bat_. At the first start it will ask for your Administrator password. If everything works fine 2 windows should appear. One for the execution and one for the Clients.
+
+If the test was successful you should get the output for all Clients (must press **Enter** after all Clients):
 
     \\machine-name or IP:
 
