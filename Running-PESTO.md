@@ -27,16 +27,24 @@ To be able to run **PESTO**, following steps need to be prepared:
 **PESTO** can be executed from a _Command Line_ (or from any scripts).
 
 
-    python ..\PESTO-master\master.py <path to Clients.json> <Working Directory> <Resources Directory> <Results Directory> <shared drive> <TASKS> <password> <number of Windows users>(optional) <port>(optional) 
+    python ..\PESTO-master\master.py <settings -> path of the .json file>
 
 Click [[here|Example]] for an example.
 
+## Settings file
+
+Every parameter must be written in a _.json_file, in the form of a **python dictionary**, under a **predefined keyword**.
+
+**Keywords**:
+* _pesto-client_path_
 ## Input Parameters
 
 ### List of Clients
 
 If the Client computer can be pinged by ist name, it can be used in this list instead of the IP-address.
-The **list of Clients** must be in a **json file**, formatted like this:
+The **list of Clients** must be written in the _Settings_ file, under the **keyword**:
+
+_**clients**_
 
     {
     "clients":
