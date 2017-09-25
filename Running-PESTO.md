@@ -170,7 +170,11 @@ To be able to **connect to shared drive** and to have the proper **rights** on t
 
 The directory **PESTO-client** must be placed on all clients on the same path. 
 
-The **parameter** _pesto-client_path_ must be the path to **PESTO-cleint**.
+The **parameter** _pesto-client_path_ must be the path to **PESTO-client**.
+
+The backslashes are important!
+
+    "pesto-client_path": "path\\"
 
 ### System variables
 
