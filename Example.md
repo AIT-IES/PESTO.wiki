@@ -53,9 +53,9 @@ _settings.json_:
 If the [[Installation|Installation]] of **PESTO** was successful, you can try the **example**.
 
 * **copy** _example-Resources_ to the **shared drive**
-* **copy** _settings.json_ to the master (accessible for PESTO)
+* **copy** _settings.json_ to the master 
 * **change** the _clients_ in _settings.json_ to your **own Clients**
-* **Change** 
+* **change** _working directory_ to your Working Directory (it will be created and deleted, could be for example: C:\WorkingDirectory)
 
 * **RUN PESTO** from _Command Line_:
 
