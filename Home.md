@@ -18,21 +18,28 @@ Under the following [[link|Installation]] u can find the complete description to
 
 # Running PESTO
 
-After **PESTO** was installed, there are just few more steps to run it.
+After **PESTO** was "installed" on all Computers, there are just few more steps to run it.
 
-* creating a _settings_ file 
-* preparing all **parameters** needed
-    * list of **Client computers**
+* create _resources directory_ with all the resources
+* create a list of _tasks_ 
+* write **all parameters** to a _.json_ file:
+    * _clients_ 
     * _working directory_
     * _resources directory_
     * _results directory_
-    * **shared drive**
-    * _**TASKS**_
-    * _Administrator password_
-    * _Path_ to **PESTO-Client**
-    * _number of Windows users_ (**optional**)
-    * the first _port_ (**optional**)
+    * _shared drive_ 
+    * _adminpassword_
+    * _tasks_ 
+    * _system variables_ (optional)
+    * _windows users_ (optional) 
+    * _port_ (optional) 
+    * _pesto-client_path_
 
+After _.json_ file was created and all resources were prepared, you can run **PESTO**:
+    
+    python ..\master.py ..\<settingsfilename>.json
+
+A complete description can be found [[here|Running PESTO]].
 
 # Example
 
