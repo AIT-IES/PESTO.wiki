@@ -17,44 +17,33 @@ In this section you can read about how to use **PESTO**. If your computers wasn'
 _.JSON_ files can be created by using a library, created for this pupose or by hand. If doing it "by hand", the file should be formatted like this:
 
     {
-    "pesto-client_path": "C:\\",
+    "pesto-client_path": <path to PESTO-client>,
     "clients":
      [
-     "bence-client1"
+     <list of Clients>
      ],
-    "working directory": "C:\\WorkingDirectory",
-    "resources directory": "Resources",
-    "results directory": "Results",
-    "shared drive": "\\\\bence-master\\x",
-    "adminpassword": "password",
+    "working directory": <path>,
+    "resources directory": <path>,
+    "results directory": <path>,
+    "shared drive": <network path>,
+    "adminpassword": <password>,
     "tasks":
      [
-     "newtest C:\\WorkingDirectory 4000 q testfile.txt",
-     "newtest C:\\WorkingDirectory 4000 w testfile.txt",
-     "newtest C:\\WorkingDirectory 3400 e testfile.txt",
-     "newtest C:\\WorkingDirectory 4000 r testfile.txt",
-     "newtest C:\\WorkingDirectory 3000 t testfile.txt",
-     "newtest C:\\WorkingDirectory 3000 i testfile.txt",
-     "newtest C:\\WorkingDirectory 3000 a testfile.txt",
-     "newtest C:\\WorkingDirectory 3000 s testfile.txt",
-     "newtest C:\\WorkingDirectory 3000 d testfile.txt",
-     "newtest C:\\WorkingDirectory 3000 o testfile.txt"
+      <list of Tasks>
      ],
     "system variables":
     {
-    "path":
+    <system variable 1>:
      [
-     "C:\\TEST\\newTest\\bin\\Debug",
-     "C:\\TEST"
+     <new values>
      ],
-     "abc":
+     "system variable 2":
      [
-     "xyz",
-     "ijk"
+     <new values>
      ]
     },
-    "windows users": "1",
-    "port": "50000"
+    "windows users": <number of Windows users>,
+    "port": <first port>
     }
 
 ## Running PESTO
