@@ -11,6 +11,7 @@ In this section you can read about how to use **PESTO**. If your computers wasn'
 * _Administrator password_
 * _**TASKS**_
 * _Path_ to **PESTO-Client**
+* _System Variables_ (**optional**)
 * _number of Windows users_ (**optional**)
 * the first _port_ (**optional**)
 * logging Level (**optional**)
@@ -204,18 +205,6 @@ The backslashes are important!
 
 `"pesto-client_path": "C:\\"`
 
-### Number of Windows Users
-
-**Optional parameter** (1 by default). It is the number of users per computer.
-
-`"windows users": 3 `
-
-### Port
-
-**Optional parameter** (50000 by default). It is the first port to be used. (all ports will be used between _Port_ and _Port + number of computers * number of users/Computer_ - 1)
-
-`"port": 30000`
-
 
 ### System variables
 
@@ -240,6 +229,19 @@ Under the **keyword** _system variables_ in the _.json_file you can add a new di
 _path1_ and _path2_ will be added to the **system variable** _PATH_.
 
 A new **system variable** _abc_ will be created, the values _xyz_ and _ijk_ will be added to it.
+
+### Number of Windows Users
+
+**Optional parameter** (1 by default). It is the number of users per computer.
+
+`"windows users": 3 `
+
+### Port
+
+**Optional parameter** (50000 by default). It is the first port to be used. (all ports will be used between _Port_ and _Port + number of computers * number of users/Computer_ - 1)
+
+`"port": 30000`
+
 
 ### Logging level
 
