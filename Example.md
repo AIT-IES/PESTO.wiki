@@ -2,7 +2,7 @@
 As a simple example a **Batch script** that creates an output file will be **executed** on the clients. 
 The **Batch script** has one input parameter - the output file name. 
 
-The folder **PESTO-example** contains a file (_settings.json_) and a directory named _example-Resources_ that contains the files _example.bat_ and _PESTO.json_.
+The folder **PESTO-example** contains a file (_settings.json_) and a directory named _example-Resources_ that contains the file _example.bat_.
 
 _example.bat_:
 
