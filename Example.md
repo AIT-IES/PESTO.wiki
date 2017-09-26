@@ -16,7 +16,7 @@ _example.bat_:
 
     echo File %1.txt was written.
 
-
+The file _settings.json_ specifies all parameters and tasks that are passed to **PESTO**:
 
 _settings.json_:
 
