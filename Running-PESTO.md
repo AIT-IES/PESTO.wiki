@@ -122,7 +122,7 @@ The purpose of the working directory shortly:
 * **running simulation _in_ Working Directory**
 * **results will be copied from Working Directory** to Results Directory
 
-     "working directory": "C:\\WorkingDirectory"
+`"working directory": "C:\\WorkingDirectory"`
 
 ### Resources Directory
 
@@ -139,7 +139,7 @@ you need to pass:
     Resources          
 
 
-    "resources directory": "Resources"
+`"resources directory": "Resources"`
 
 
 ### Results Directory
