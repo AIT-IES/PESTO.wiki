@@ -14,6 +14,7 @@ In this section you can read about how to use **PESTO**. If your computers wasn'
 * _number of Windows users_ (**optional**)
 * the first _port_ (**optional**)
 * logging Level (**optional**)
+* user who executes Tasks (**optional**)
 
 ## Running PESTO
 
