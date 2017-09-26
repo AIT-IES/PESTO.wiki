@@ -180,7 +180,8 @@ To be able to **connect to shared drive** and to have the proper **rights** on t
 
 * The **tasks** must have an executable form -> `<file to be executed> <arguments>`
 * **PESTO** will append the _working directory_ to the task -> `working directory\file to be executed <arguments>`
-* the **task** will be executed in the _working directory_ -> all results will be saved there
+* the **task** will be executed in the _working directory_ -> all result file should be created here
+* new files from the _working directory_ will be copied to the _results directory_
 
 _Tasks_:
 
