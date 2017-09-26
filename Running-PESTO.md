@@ -13,6 +13,7 @@ In this section you can read about how to use **PESTO**. If your computers wasn'
 * _Path_ to **PESTO-Client**
 * _number of Windows users_ (**optional**)
 * the first _port_ (**optional**)
+* logging Level (**optional**)
 
 ## Running PESTO
 
@@ -63,7 +64,8 @@ _.JSON_ files can be created by using a library, created for this pupose or by h
      ]
     },
     "windows users": <number of Windows users>,
-    "port": <first port>
+    "port": <first port>,
+    "loglevel": <level>
     }
 
 **Keywords**:
@@ -77,7 +79,8 @@ _.JSON_ files can be created by using a library, created for this pupose or by h
 * _system variables_ (optional) -> changes in the system variables, if needed
 * _windows users_ (optional) -> number of Windows users per Computer
 * _port_ (optional) -> first port to be used (50000 by default)
-* _pesto-client_path_ -> path to the PESTO-client directory on the Clients 
+* _pesto-client_path_ -> path to the PESTO-client directory on the Clients
+* _loglevel_ (optional) -> the Level of the logging (INFO/WARNING)
 
 ## Input Parameters
 
@@ -199,3 +202,8 @@ Under the **keyword** _system variables_ in the _.json_file you can add a new di
 _path1_ and _path2_ will be added to the **system variable** _PATH_.
 
 A new **system variable** _abc_ will be created, the values _xyz_ and _ijk_ will be added to it.
+
+### Logging level
+
+* _loglevel_ = _info_, all Information about the simulation will be written to the logfiles.
+* _loglevel_ = _warning_, just _Errors_ and _warnings_ will be written to the logfiles
