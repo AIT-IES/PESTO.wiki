@@ -45,7 +45,15 @@ _settings.json_:
      "example.bat result9",
      "example.bat result10",
      "exampl.bat result11",
-     "xample.bat result12" 
+     "xample.bat result12",
+     "example.bat result13",
+     "example.bat result14",
+     "example.bat result15",
+     "example.bat result16",
+     "example.bat result17",
+     "example.bat result18",
+     "example.bat result19",
+     "example.bat result20,
      ],
     "windows users": 1
     }
