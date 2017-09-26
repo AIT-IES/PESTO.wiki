@@ -212,10 +212,14 @@ A new **system variable** _abc_ will be created, the values _xyz_ and _ijk_ will
 
 ### Logging level
 
+**Optional Parameter**
+
 * _loglevel_ = _info_, all Information about the simulation will be written in the logfiles.
 * _loglevel_ = _warning_, just _errors_ and _warnings_ will be written in the logfiles.
 
 ### User
+
+**Optional Parameter**
 
 In case of **one Windows user** per Computer, it is possible to execute the tasks as a **selected user**.
 If there is a keyword, _user_ in the _.JSON_ file, with the **two elements**, _username_ and _userpassword_, the tasks will be executed as this user. The only restriction is that, that the output wont be streamed to the screen, it will be written in the logfiles.
