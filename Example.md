@@ -4,7 +4,7 @@ The **Batch script** has one input parameter - the output file name.
 
 The folder **PESTO-example** contains a file (_settings.json_) and a directory named _example-Resources_ containing the file _example.bat_.
 
-_example.bat_ writes the _username_ and the _computername_ to a file, named from the parameter:
+_example.bat_ writes the _username_ and the _computername_ to a file named according to the first input argument:
 
 _example.bat_:
 
@@ -14,7 +14,7 @@ _example.bat_:
     @echo %username%>>%1.txt
     @echo %computername%>>%1.txt
 
-    echo File, %1.txt was written.
+    echo File %1.txt was written.
 
 
 
