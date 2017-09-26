@@ -206,4 +206,4 @@ A new **system variable** _abc_ will be created, the values _xyz_ and _ijk_ will
 ### Logging level
 
 * _loglevel_ = _info_, all Information about the simulation will be written to the logfiles.
-* _loglevel_ = _warning_, just _Errors_ and _warnings_ will be written to the logfiles
+* _loglevel_ = _warning_, just _errors_ and _warnings_ will be written to the logfiles.
