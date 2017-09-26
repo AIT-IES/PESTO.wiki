@@ -22,6 +22,7 @@
 
 ### PsKill and PsExec window jumps up and desappears
 - check pesto-client_path (and if ist really correct on all machines)
+- acces denied !!!!!!!
 
 ### Connected to some Clients but not to all
 - check at Computer -> manage -> shared drive sessions
