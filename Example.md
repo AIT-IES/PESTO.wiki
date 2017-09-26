@@ -56,11 +56,11 @@ To test your [[Installation|Installation]] of **PESTO** this **example** can be 
 
 * **copy** _example-Resources_ to the **shared drive**
 * **copy** _settings.json_ to the master 
-* **change** the _clients_ in _settings.json_ to your **own Clients** (see [[input parameters|Running-PESTO#input-parameters]])
-* **change** _working directory_ to your working directory (it will be created and deleted, could be for example: C:\WorkingDirectory)
-* **change** _pesto-client_path_ to the path **PESTO-client** was placed
-* **change** _shared drive_ to the network path of your shared drive (for example: \\\\master-computer\\x)
-* **change** _adminpassword_ to the password of your Administrator account
+* **change** the _clients_ in _settings.json_ to your **own Clients** (see [[list-of-clients|Running-PESTO#input-parameters]])
+* **change** _working directory_ to your working directory (see [[working-directory|Running-PESTO#input-parameters]])
+* **change** _pesto-client_path_ to the path **PESTO-client** was placed (see [[working-directory|Running-PESTO#pesto-client_path]])
+* **change** _shared drive_ to the network path of your shared drive (see [[shared-drive|Running-PESTO#pesto-client_path]])
+* **change** _adminpassword_ to the password of your Administrator account (see [[shared-drive|Running-PESTO#administrator-password]])
 * **RUN PESTO** from _Command Line_:
 
     python ..\master.py ..\settings.json
