@@ -150,7 +150,7 @@ The path to Results Directory must be passed relatively to shared drive (just li
 
 All results will be copied here.
 
-    "results directory": "Results"
+`"results directory": "Results"`
 
 ### Shared Drive
 
@@ -167,25 +167,25 @@ right click on _Computer -> Manage -> Shared Folders -> Sessions_
 
 PESTO **creates** connections and **deletes** them after finishing the Simulation.
 
-    "shared drive": "\\\\master-computer\\x"
+`"shared drive": "\\\\master-computer\\x"`
 
 ### Administrator Password
 
 To be able to **connect to shared drive** and to have the proper **rights** on the Clients, the **Administrator password** must be passed.
 
-    "adminpassword": "password"
+`"adminpassword": "password"`
 
 ### Number of Windows Users
 
 **Optional parameter** (1 by default). It is the number of users per computer.
 
-    "windows users": 3 
+`"windows users": 3 `
 
 ### Port
 
 **Optional parameter** (50000 by default). It is the first port to be used. (all ports will be used between _Port_ and _Port + number of computers * number of users/Computer_ - 1)
 
-    "port": 30000
+`"port": 30000`
 
 ### PESTO-Client_path
 
@@ -195,7 +195,7 @@ The **parameter** _pesto-client_path_ must be the path to **PESTO-client**.
 
 The backslashes are important!
 
-    "pesto-client_path": "C:\\"
+`"pesto-client_path": "C:\\"`
 
 ### System variables
 
@@ -231,8 +231,7 @@ A new **system variable** _abc_ will be created, the values _xyz_ and _ijk_ will
     * _successful_ connection
     * _received task_ and _return value_
 
-    
-    '"loglevel": "debug"'
+`"loglevel": "debug"`
 
 ### User
 
