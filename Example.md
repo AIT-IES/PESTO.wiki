@@ -77,6 +77,9 @@ For the **first time PESTO** will be asking for the **Administrator password two
 
 If you want to run the _example_ with more Windows users, change _windows users_ in the _.json_ file to an other number. (len(clients) * Windows users <= 20)
 
+If you run the _example_ with **one user per Computer**, you can try to execute it as another _user_. ([[more information|Running-PESTO#user]])
+
+
 ### Results
 
 If the example was succesful you will get a Directory _example-Results_ created on the shared drive. The contents of this Results Directory will be 18 files (_resultX.txt_), a file called _tasks_error_in_execution_ (it contains the two tasks _"exampl.bat result11"_ and _"xample.bat result12"_) and logfiles for all Clients and the Master. In the logfiles you can find information about the whole process, inclusive error messages. If the exemple was run with 20 Clients, the master logfile cant be copied to the shared drive -> it will be saved in the directory PESTO-master.
