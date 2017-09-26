@@ -152,6 +152,8 @@ All results will be copied here.
 
 ### Shared Drive
 
+(for example: \\\\master-computer\\x)
+
 To transfer data between the Master and the Clients you need to use a **shared drive**. You can **pass** the shared drive to PESTO by using its **Network Path**. 
 On Windows, shared drives have a **limitation** in the number of connections (on Windows 7 its 20 connections), **every user** connected to the drive counts as **one connection** (so for example you can use 20 computers with 1 user or 5 computers with 4 users on Windows 7...)
 
