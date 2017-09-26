@@ -175,6 +175,14 @@ To be able to **connect to shared drive** and to have the proper **rights** on t
 
 `"adminpassword": "password"`
 
+### TASKS
+
+* The **tasks** must have an executable form -> `<file to be executed> <arguments>`
+* **PESTO** will append the _working directory_ to the task -> `working directory\file to be executed <arguments>`
+
+    
+
+
 ### PESTO-Client_path
 
 The directory **PESTO-client** must be placed on all clients on the same path. 
