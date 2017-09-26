@@ -1,4 +1,5 @@
-##Possible Errors and Solutions
+##General
+- see Installation and running Pesto
 - loglevel -> debug
 
 ### Settings file false formatted
@@ -14,7 +15,7 @@
 ### PsKill window wont close and writes -> Connecting to <computer-name>...
 - Computer can be pinged but no Connection with pstools possible. 
 - check maybe VM is shut down (it can be pinged with return value 0 but ist unreachable)
-- check Installation steps (Firewall Settings)
+- check Installation steps (Firewall Settings / Admin account)
 
 ### Computer: <computer-name> cant be pinged.
 -check Clients name, computername != vm-name !!!!!!!!!!
@@ -36,14 +37,28 @@
 - u can get licenses to the admin account
 - u can specifie an other user with licenses -> more info....
 
-### Writes Server started
+### Writes Server started (does nothing else)
 - cant connect to all Clients (untill then)
 - connecting to Clients has 60 sec timeout for all Clients. 
 - after 60 sec u can see the logfiles with the possible Errors.
 - if no logfile from Clients( some Clients) -> psexec or connecting to shared drive failed
 - if shared drive Connection failed u can check on the Client -> PESTO-Client\ LOGFILES
 - if psexec failed -> nothing happened on the Client
+    - admin account / Firewall 
 
+### Port cant be used
+- check ports
+- choose other ports -> more info...
+
+### Return value of the Simulation 100 
+- workingdir couldnt be cleaned after the Simulation
+- results couldnt be copied
+- error in execution
+
+### Return value of the Simulation not 0
+- if 100 see before
+- if not 0 and not 100, ist the return value of the executed task.
+    - cant find a file or sg maybe... 
 
 
 
