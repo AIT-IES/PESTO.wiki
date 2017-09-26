@@ -96,8 +96,6 @@ _.JSON_ files can be created by using a library, created for this pupose or by h
 If the Client computer can be pinged by ist name, it can be used in this list instead of the IP-address.
 The **list of Clients** must be written in the _Settings_ file, under the **keyword**:
 
-_clients_
-
     "clients":
      [
      "client1",
@@ -124,8 +122,6 @@ The purpose of the working directory shortly:
 * **running simulation _in_ Working Directory**
 * **results will be copied from Working Directory** to Results Directory
 
-_Working Directory_:
-
     "working directory": "C:\\WorkingDirectory"
 
 
@@ -144,6 +140,9 @@ you need to pass:
     Resources          
 
 
+    "resources directory": "Resources"
+
+
 ### Results Directory
 
 The Results Directory (just like the Resources Directory) **must be placed on the shared drive**. It doesnt need to exist, it can be created by **PESTO**.
@@ -151,6 +150,8 @@ The Results Directory (just like the Resources Directory) **must be placed on th
 The path to Results Directory must be passed relatively to shared drive (just like the Resources Directory)
 
 All results will be copied here.
+
+    "results directory": "Results"
 
 ### Shared Drive
 
@@ -167,18 +168,25 @@ right click on _Computer -> Manage -> Shared Folders -> Sessions_
 
 PESTO **creates** connections and **deletes** them after finishing the Simulation.
 
+    "shared drive": "\\\\master-computer\\x"
 
 ### Administrator Password
 
 To be able to **connect to shared drive** and to have the proper **rights** on the Clients, the **Administrator password** must be passed.
 
+    "adminpassword": "password"
+
 ### Number of Windows Users
 
-**Optional parameter** (1 by default). It is the number of users per computer. 
+**Optional parameter** (1 by default). It is the number of users per computer.
+
+    "windows users": 3 
 
 ### Port
 
 **Optional parameter** (50000 by default). It is the first port to be used. (all ports will be used between _Port_ and _Port + number of computers * number of users/Computer_ - 1)
+
+    "port": 30000
 
 ### PESTO-Client_path
 
@@ -224,6 +232,8 @@ A new **system variable** _abc_ will be created, the values _xyz_ and _ijk_ will
     * _successful_ connection
     * _received task_ and _return value_
 
+    "loglevel": "debug"
+
 ### User
 
 **Optional Parameter**
@@ -233,6 +243,6 @@ If there is a keyword, _user_ in the _.JSON_ file, with the **two elements**, _u
 
     "user":
     [
-    <username>,
-    <userpassword>
+    "user",
+    "password"
     ]
