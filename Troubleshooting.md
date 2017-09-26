@@ -1,8 +1,3 @@
-- shared drive Limit
-
-- buffering Simulation
-
-- license
 ##Possible Errors and Solutions
 - loglevel -> debug
 
@@ -29,6 +24,25 @@
 
 ### Connected to some Clients but not to all
 - check at Computer -> manage -> shared drive sessions
+- possible with less then 20 Clients that the Connection Limit of the shared drive was reached -> Close by Hand
+
+### Cant see Simulation Output
+- on more Windows user or with a specified user ist normal -> written in the logfiles
+- with the Administrator -> the Simulation is buffered by itself
+
+### Cant run Simulation -> new license Errors
+- it is ran by the Administrator account by Default (in 1 user mode)
+- to the Administrator account u dont have licenses
+- u can get licenses to the admin account
+- u can specifie an other user with licenses -> more info....
+
+### Writes Server started
+- cant connect to all Clients (untill then)
+- connecting to Clients has 60 sec timeout for all Clients. 
+- after 60 sec u can see the logfiles with the possible Errors.
+- if no logfile from Clients( some Clients) -> psexec or connecting to shared drive failed
+- if shared drive Connection failed u can check on the Client -> PESTO-Client\ LOGFILES
+- if psexec failed -> nothing happened on the Client
 
 
 
