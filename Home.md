@@ -25,11 +25,11 @@ After succesfully following these steps it is highly recommended to test your in
 
 # Running PESTO
 
-After **PESTO** was "installed" on all Computers, there are just few more steps to run it.
+After **PESTO** was installed on all computers and tested with the above example, there are just few more steps to run it:
 
-* create _resources directory_ with all the resources
-* create a list of _tasks_ 
-* write **all parameters** to a _.json_ file:
+* create a _resources directory_ with all the resources needed to run your tasks
+* prepare the list of _tasks_ that have to be run in parallel
+* write **all parameter settings and tasks** to a _.json_ file which forms the single input for **PESTO**:
     * _clients_ 
     * _working directory_
     * _resources directory_
