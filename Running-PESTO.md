@@ -217,7 +217,7 @@ A new **system variable** _abc_ will be created, the values _xyz_ and _ijk_ will
 * _loglevel_ = _debug_, all Information about the simulation will be written in the logfiles.
 * _loglevel_ = _info_, Information written in the logfiles:
     * _errors_ and _warnings_ 
-    * _successful Connection
+    * _successful_ connection
     * _received task_ and _return value_
 
 ### User
