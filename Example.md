@@ -67,7 +67,7 @@ To test your [[Installation|Installation]] of **PESTO** this **example** can be 
 * **change** the _clients_ in _settings.json_ to your **own Clients** ([[more information|Running-PESTO#input-parameters]])
 * **change** _working directory_ to your working directory ([[more information|Running-PESTO#input-parameters]])
 * **change** _pesto-client_path_ to the path **PESTO-client** was placed ([[more information|Running-PESTO#pesto-client_path]])
-* **change** _shared drive_ to the network path of your shared drive ([[more information|Running-PESTO#pesto-client_path]])
+* **change** _shared drive_ to the network path of your shared drive ([[more information|Running-PESTO#shared-drive]])
 * **change** _adminpassword_ to the password of your Administrator account ([[more information|Running-PESTO#administrator-password]])
 * **RUN PESTO** from _Command Line_:
 
