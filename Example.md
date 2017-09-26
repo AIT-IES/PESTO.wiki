@@ -2,19 +2,21 @@
 As a simple example a **Batch script** that creates an output file will be **executed** on the clients. 
 The **Batch script** has one input parameter - the output file name. 
 
-The folder **PESTO-example** contains a file (_settings.json_) and a directory named _example-Resources_ that contains the file _example.bat_.
+The folder **PESTO-example** contains a file (_settings.json_) and a directory named _example-Resources_ containing the file _example.bat_.
+
+_example.bat_ writes the _username_ and the _computername_ to a file, named from the parameter:
 
 _example.bat_:
 
     @echo off
 
-    @echo PESTO - Example>%1.txt
+    @echo PESTO - Example>>%1.txt
     @echo %username%>>%1.txt
     @echo %computername%>>%1.txt
 
     echo File, %1.txt was written.
 
-_example.bat_ writes the _username_ and the _computername_ to a file, named from the parameter.
+
 
 _settings.json_:
 
