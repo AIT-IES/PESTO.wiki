@@ -260,7 +260,7 @@ A new **system variable** _abc_ will be created, the values _xyz_ and _ijk_ will
 **Optional Parameter**
 
 In case of **one Windows user** per Computer, it is possible to execute the tasks as a **selected user**.
-If there is a keyword, _user_ in the _.JSON_ file, with the **two elements**, _username_ and _userpassword_, the tasks will be executed as this user. The only restriction is that, that the output wont be streamed to the screen, it will be just written in the logfiles.
+If there is a keyword, _user_ in the _.JSON_ file, with the **two elements**, _username_ and _userpassword_, the tasks will be executed as this user. The only restriction is that, that the output wont be streamed to the screen, it will be just written in the logfiles. The _user_ must exist on all Computers.
 
     "user":
     [
