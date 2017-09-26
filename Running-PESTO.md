@@ -8,13 +8,13 @@ In this section you can read about how to use **PESTO**. If your computers wasn'
 * _resources directory_
 * _results directory_
 * **shared drive**
-* _**TASKS**_
 * _Administrator password_
+* _**TASKS**_
 * _Path_ to **PESTO-Client**
 * _number of Windows users_ (**optional**)
 * the first _port_ (**optional**)
 * logging Level (**optional**)
-* user who executes Tasks (**optional**)
+* user who executes tasks (**optional**)
 
 ## Running PESTO
 
@@ -39,7 +39,6 @@ Every parameter must be written in a _.json_file, in the form of a **python dict
 _.JSON_ files can be created by using a library, created for this pupose or by hand. If doing it "by hand", the file should be formatted like this:
 
     {
-    "pesto-client_path": <path to PESTO-client>,
     "clients":
      [
      <list of Clients>
@@ -53,6 +52,7 @@ _.JSON_ files can be created by using a library, created for this pupose or by h
      [
       <list of Tasks>
      ],
+    "pesto-client_path": <path to PESTO-client>,
     "system variables":
     {
     <system variable 1>:
@@ -82,10 +82,10 @@ _.JSON_ files can be created by using a library, created for this pupose or by h
 * _shared drive_ -> shared drive with the results and resources directories
 * _adminpassword_ -> password to the Administrator accounts
 * _tasks_ -> list of Tasks to be executed
+* _pesto-client_path_ -> path to the PESTO-client directory on the Clients
 * _system variables_ (optional) -> changes in the system variables, if needed
 * _windows users_ (optional) -> number of Windows users per Computer
 * _port_ (optional) -> first port to be used (50000 by default)
-* _pesto-client_path_ -> path to the PESTO-client directory on the Clients
 * _loglevel_ (optional) -> the level of the logging (INFO/WARNING)
 * _user_ (optional) -> username and Password of the user, who should execute the tasks (just in case of 1 Windows user per Computer)
 
@@ -98,13 +98,11 @@ The **list of Clients** must be written in the _Settings_ file, under the **keyw
 
 _clients_
 
-    {
     "clients":
      [
      "client1",
      "127.0.0.0"
      ]
-    }
 
 ### Working Directory
 
@@ -125,6 +123,10 @@ The purpose of the working directory shortly:
 * resources from Resources Directory will be **copied to Working Directory**
 * **running simulation _in_ Working Directory**
 * **results will be copied from Working Directory** to Results Directory
+
+_Working Directory_:
+
+    "working directory": "C:\\WorkingDirectory"
 
 
 ### Resources Directory
