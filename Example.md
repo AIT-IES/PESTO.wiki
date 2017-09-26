@@ -51,14 +51,13 @@ _settings.json_:
     }
 
 ### Run example
-[[test|Running-PESTO#input-parameters]]
 
 To test your [[Installation|Installation]] of **PESTO** this **example** can be run by following these steps:
 
 * **copy** _example-Resources_ to the **shared drive**
 * **copy** _settings.json_ to the master 
-* **change** the _clients_ in _settings.json_ to your **own Clients**
-* **change** _working directory_ to your Working Directory (it will be created and deleted, could be for example: C:\WorkingDirectory)
+* **change** the _clients_ in _settings.json_ to your **own Clients** (see [[input parameters|Running-PESTO#input-parameters]])
+* **change** _working directory_ to your working directory (it will be created and deleted, could be for example: C:\WorkingDirectory)
 * **change** _pesto-client_path_ to the path **PESTO-client** was placed
 * **change** _shared drive_ to the network path of your shared drive (for example: \\\\master-computer\\x)
 * **change** _adminpassword_ to the password of your Administrator account
