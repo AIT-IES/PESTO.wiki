@@ -19,6 +19,9 @@ Installing **PESTO** on your machine involves the following steps:
 
 A complete description of these steps can be found in Section [[link|Installation]].
 
+# Example
+
+To see how **PESTO** works, you can run a simple [[example|Example]], executing a _batch file_ on the clients, writing files, and copiing them to the _results directory_.
 
 # Running PESTO
 
@@ -45,10 +48,6 @@ After _.json_ file was created and all resources were prepared, you can run **PE
     python ..\master.py ..\<settingsfilename>.json
 
 A complete description can be found [[here|Running PESTO]].
-
-# Example
-
-To see how **PESTO** works, you can run a simple [[example|Example]], executing a _batch file_ on the clients, writing files, and copiing them to the _results directory_.
 
 # Troubleshooting
 
