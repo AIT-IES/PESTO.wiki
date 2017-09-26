@@ -175,6 +175,16 @@ To be able to **connect to shared drive** and to have the proper **rights** on t
 
 `"adminpassword": "password"`
 
+### PESTO-Client_path
+
+The directory **PESTO-client** must be placed on all clients on the same path. 
+
+The **parameter** _pesto-client_path_ must be the path to **PESTO-client**.
+
+The backslashes are important!
+
+`"pesto-client_path": "C:\\"`
+
 ### Number of Windows Users
 
 **Optional parameter** (1 by default). It is the number of users per computer.
@@ -187,15 +197,6 @@ To be able to **connect to shared drive** and to have the proper **rights** on t
 
 `"port": 30000`
 
-### PESTO-Client_path
-
-The directory **PESTO-client** must be placed on all clients on the same path. 
-
-The **parameter** _pesto-client_path_ must be the path to **PESTO-client**.
-
-The backslashes are important!
-
-`"pesto-client_path": "C:\\"`
 
 ### System variables
 
