@@ -51,6 +51,7 @@ _settings.json_:
     }
 
 ### Run example
+[[test|Running-PESTO#input-parameters]]
 
 To test your [[Installation|Installation]] of **PESTO** this **example** can be run by following these steps:
 
