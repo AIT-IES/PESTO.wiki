@@ -66,7 +66,12 @@ _.JSON_ files can be created by using a library, created for this pupose or by h
     },
     "windows users": <number of Windows users>,
     "port": <first port>,
-    "loglevel": <level>
+    "loglevel": <level>,
+    "user":
+    [
+    <username>,
+    <userpassword>
+    ]
     }
 
 **Keywords**:
@@ -81,7 +86,8 @@ _.JSON_ files can be created by using a library, created for this pupose or by h
 * _windows users_ (optional) -> number of Windows users per Computer
 * _port_ (optional) -> first port to be used (50000 by default)
 * _pesto-client_path_ -> path to the PESTO-client directory on the Clients
-* _loglevel_ (optional) -> the Level of the logging (INFO/WARNING)
+* _loglevel_ (optional) -> the level of the logging (INFO/WARNING)
+* _user_ (optional) -> username and Password of the user, who should execute the tasks (just in case of 1 Windows user per Computer)
 
 ## Input Parameters
 
