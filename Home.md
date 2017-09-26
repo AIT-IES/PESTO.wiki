@@ -8,16 +8,16 @@ PESTO - Parallel Execution Simulation Tool - was developed at AIT-IES with the p
 **PsTools** has to be run by the Administrator account, not only an user with administrator rights but the actual Administrator account. The Administrator account must therefore be activated and access to it is a main requirement to run **PESTO**.
 
 # Installation
-Before using **PESTO** you need to "install" it. 
-* **python 3** must be installed and added to the PATH
+Installing **PESTO** on your machine involves the following steps:
+* **Python 3** must be installed and added to the Windows PATH
 * **PsExec** must be installed
 * the **Administrator account** must be activated
 * all computers must have the same **Administrator password**
-* **Firewall** settings 
+* changing Windows **Firewall** settings 
 * **PESTO** must be copied to the computers
-* **shared drive** settings
+* a **shared drive** has to be prepared
 
-Under the following [[link|Installation]] u can find the complete description to install **PESTO**. 
+Under the following [[link|Installation]] you can find the complete description to install **PESTO**. 
 
 
 # Running PESTO
