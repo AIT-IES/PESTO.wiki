@@ -122,8 +122,7 @@ The purpose of the working directory shortly:
 * **running simulation _in_ Working Directory**
 * **results will be copied from Working Directory** to Results Directory
 
-    "working directory": "C:\\WorkingDirectory"
-
+     "working directory": "C:\\WorkingDirectory"
 
 ### Resources Directory
 
@@ -196,7 +195,7 @@ The **parameter** _pesto-client_path_ must be the path to **PESTO-client**.
 
 The backslashes are important!
 
-    "pesto-client_path": "path\\"
+    "pesto-client_path": "C:\\"
 
 ### System variables
 
@@ -232,7 +231,8 @@ A new **system variable** _abc_ will be created, the values _xyz_ and _ijk_ will
     * _successful_ connection
     * _received task_ and _return value_
 
-    "loglevel": "debug"
+    
+    '"loglevel": "debug"'
 
 ### User
 
