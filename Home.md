@@ -21,7 +21,7 @@ A complete description of these steps can be found in Section [[link|Installatio
 
 # Example
 
-To see how **PESTO** works, you can run a simple [[example|Example]], executing a _batch file_ on the clients, writing files, and copiing them to the _results directory_.
+After succesfully following these steps it is highly recommended to test your installation of **PESTO** with a simple example as described in Section [[example|Example]]. This example executes a _batch file_ on the clients that emulates a simulation run (including the output of files).
 
 # Running PESTO
 
