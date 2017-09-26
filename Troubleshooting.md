@@ -1,6 +1,4 @@
-
-##General
-
+## General
 - see Installation and running Pesto
 - loglevel -> debug
 
