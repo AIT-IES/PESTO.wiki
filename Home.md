@@ -41,7 +41,8 @@ After **PESTO** was "installed" on all Computers, there are just few more steps 
     * _windows users_ (optional) 
     * _port_ (optional) 
     * _pesto-client_path_
-    * _loglevel_
+    * _loglevel_ (optional)
+    * _user_ (optional)
 
 After _.json_ file was created and all resources were prepared, you can run **PESTO**:
     
