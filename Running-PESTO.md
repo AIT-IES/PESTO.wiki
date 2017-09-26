@@ -190,7 +190,9 @@ _Tasks_:
      "simulation arg3",
      "simulation arg4"
      ]
- 
+
+
+All result files must have a different name -> files with the same name overwrite each other
 
 ### PESTO-Client_path
 
