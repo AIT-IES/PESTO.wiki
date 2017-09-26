@@ -8,11 +8,11 @@
 ### No keyword found <keyword>
 - not optional keywords, check .json file
 
-### Resources directory < _resources directory_ > cant be found
+### Resources directory "resources directory" cant be found
 - check Connection to shared drive
 - check resourcesdir
 
-### PsKill window wont close and writes -> Connecting to <computer-name>...
+### PsKill window wont close and writes -> Connecting to "computer-name"...
 - Computer can be pinged but no Connection with pstools possible. 
 - check maybe VM is shut down (it can be pinged with return value 0 but ist unreachable)
 - check Installation steps (Firewall Settings / Admin account)
