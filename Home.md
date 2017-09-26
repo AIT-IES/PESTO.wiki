@@ -44,12 +44,12 @@ After **PESTO** was installed on all computers and tested with the above example
     * _loglevel_ (optional)
     * _user_ (optional)
 
-After _.json_ file was created and all resources were prepared, you can run **PESTO**:
+After the _.json_ file was created and the resource directory is prepared **PESTO** can be run with the following command:
     
-    python ..\master.py ..\<settingsfilename>.json
+    python [PESTO directory]\PESTO-master\master.py [path to .json file]\<settingsfilename>.json
 
-A complete description can be found [[here|Running PESTO]].
+A complete description of how to run PESTO can be found [[here|Running PESTO]].
 
 # Troubleshooting
 
-There are several possible errors while running **PESTO**. We were trying to collect some/most of them with possible [[solutions|Troubleshooting]]. 
+Multiple possible errors might occur while running **PESTO**. We were trying to collect some/most of them and tried to indicate possible [[solutions|Troubleshooting]]. 
