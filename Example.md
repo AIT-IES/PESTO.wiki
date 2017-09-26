@@ -52,7 +52,7 @@ _settings.json_:
 
 ### Run example
 
-If the [[Installation|Installation]] of **PESTO** was successful, you can try the **example**.
+To test your [[Installation|Installation]] of **PESTO** this **example** can be run by following these steps:
 
 * **copy** _example-Resources_ to the **shared drive**
 * **copy** _settings.json_ to the master 
