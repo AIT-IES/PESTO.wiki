@@ -50,22 +50,19 @@ Cant start PsExec (probably PsKill neither). Writes the error message above.
 ### PsExec window jumps up and desappears
 PsExec can be started, but some error occurs while executing PESTO-Client.
 #### Hints: 
-- check _pesto-client_path_ (and if its really placed there on all machines) ([[more Information|Running-PESTO#pesto-client_path]])
+* check _pesto-client_path_ (and if its really placed there on all machines) ([[more Information|Running-PESTO#pesto-client_path]])
 
 ### Timeout while connecting to clients
 **PESTO** connects to the Clients in a special order. If it cant connect to one of the clients, the Simulation wont be started. There are several possible reasons for this error. The most probably is, that the shared drive limit was reached.
 #### Hints:
-- check at _Computer (right click) -> manage -> Shared Folders -> Sessions_
+* check at _Computer (right click) -> manage -> Shared Folders -> Sessions_ 
+* check logfiles for other possible reasons 
 
-### Cant see Simulation Output
-- on more Windows user or with a specified user ist normal -> written in the logfiles
-- with the Administrator -> the Simulation is buffered by itself
-
-### Cant run Simulation -> new license Errors
-- it is ran by the Administrator account by Default (in 1 user mode)
-- to the Administrator account u dont have licenses
-- u can get licenses to the admin account
-- u can specifie an other user with licenses -> more info....
+### Cant run Simulation -> license errors
+If you get an error from inside of your Simulation, that some license files are missing, its because **PESTO** executes the Simulation on the Clients as the Administrator account (in one Windows user mode). 
+#### Hints: 
+- add license files to the Administrator account
+- you can specify an other user with licenses, to execute the Simulation ([[more Information|]]) 
 
 ### Writes Server started (does nothing else)
 - cant connect to all Clients (untill then)
