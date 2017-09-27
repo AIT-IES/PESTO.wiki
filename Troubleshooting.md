@@ -61,6 +61,7 @@
 - if not 0 and not 100, ist the return value of the executed task.
     - cant find a file or sg maybe... 
 
-
+### PESTO.json "keyword":"value"
+- value must be a list alone too
 
 
