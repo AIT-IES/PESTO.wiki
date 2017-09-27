@@ -6,14 +6,16 @@ For General Information about installing or running **PESTO** see Sections [[Ins
 To get more information about the process, change _loglevel_ to _debug_. ([[more Information|Running-PESTO#logging-level]])
 
 ### Settings file false formatted
-In case of a false formatted _.json_ file, you get the error message above and for help, a line with the type and place of the format-error. (for Example: `Expecting ',' delimiter: line 40 column 1 (char 841)`
+In case of a false formatted _.json_ file, you get the error message above and for help, a line with the type and place of the format-error. (For example: `Expecting ',' delimiter: line 40 column 1 (char 841)`
 #### Hints:
 * use a predefined library to create _.json_ files (like the _json_ library in **python**)
 ### No keyword found {keyword}
 In case of a missing (**not optional**) keyword from the _.json_ file, **PESTO** stops running with the message above.
 #### Hints:
-* Read [[Running PESTO / Input Parameters|Running-PESTO#input-parameters]]
-### Resources directory "resources directory" cant be found
+* all keywords are lower-case
+* read [[Running PESTO / Input Parameters|Running-PESTO#input-parameters]]
+### Resources directory {resources directory} cant be found
+After reading the settings, **PESTO** combines _shared drive_ and _resources directory_ to get the absolute path of _resources directory_. For example `\\master-computer\x\Resources`. 
 - check Connection to shared drive
 - check resourcesdir
 
