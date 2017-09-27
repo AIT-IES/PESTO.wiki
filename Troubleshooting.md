@@ -43,7 +43,7 @@ PsKill has no timeout setting, it waits until the master program runs.(PsExec ha
 ### Error executing PsExec
 Cant start PsExec (probably PsKill neither). Writes the error message above.
 #### Hints:
-* check if Administrator account is activated ([[more information|
+* check if Administrator account is activated ([[more information|Installation#step-iii-activating-the-administrator-account]]
 ### PsKill and PsExec window jumps up and desappears
 - check pesto-client_path (and if ist really correct on all machines)
 - acces denied !!!!!!!
