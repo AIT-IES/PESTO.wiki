@@ -31,7 +31,8 @@ PsKill has no timeout setting, it waits until the master program runs.(PsExec ha
 #### Hints:
 * check computer name or ip 
 * ping computer (if PsExec and PsKill starts, the computer can be pinged successfull (return value 0), but the ping maybe shows a message like: Reques timed out. or Destination host unreachable.  
-* check [[Installation / Firewall Settings|Installation#step-v-firewall-settings]]  
+* check [[Installation / Firewall Settings|Installation#step-v-firewall-settings]]
+* check if Administrator account is activated on the Client  
 
 ### Computer: {computer-name} cant be pinged.
 **PESTO** checks all computers from the _client list_ by **pinging**.
