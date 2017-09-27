@@ -77,7 +77,7 @@ When running **PESTO** for the **first time** you will be asked for the **Admini
 
 If you want to run the _example_ with more Windows users, change _windows users_ in the _.json_ file to another number (# of clients * # of Windows users <= 20) ([[more information|Running-PESTO#number-of-windows-users]])
 
-If you run the _example_ with **one user per client**, you can execute it as another _user_. 
+If you run the _example_ with **one user per client**, you can execute it as another _user_. ([[more information|Running-PESTO#user]])
 
 
 ### Results
