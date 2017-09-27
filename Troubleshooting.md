@@ -1,4 +1,6 @@
 ## General
+
+In this Section you can read about some possible errors and how to deal with them.  
 - see Installation and running Pesto
 - loglevel -> debug
 
@@ -64,4 +66,4 @@
 ### PESTO.json "keyword":"value"
 - value must be a list alone too
 
-
+### PsKIll cant kill xD
