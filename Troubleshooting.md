@@ -90,6 +90,9 @@ If the return value is not 0 and neither 100, the error occurred in the task ins
 #### Hints:
 * try to execute the task from a command line (in the _working directory_) by hand. 
 
-### PESTO.json "keyword":"value"
-- value must be a list alone too
+### Error occurred by System Variables
+**PESTO** doesnt have a checking mechanism for the System Variables. If the System Variable exists, the new value will be appended, if ist not, it will be created with the values.
+#### Hints:
+* check misspelling
+* System Variable **value** is always a **LIST** -> `"keyword": ["value"]`
 
