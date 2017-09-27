@@ -23,7 +23,7 @@ A complete description of these steps can be found in Section [[Installation|Ins
 
 # Example
 
-After succesfully following these steps it is highly recommended to test your installation of **PESTO** with a simple example as described in Section [[example|Example]]. This example executes a _batch file_ on the clients that emulates a simulation run (including the output of files).
+After succesfully following these steps it is highly recommended to test your installation of **PESTO** with a simple example as described in Section [[Example|Example]]. This example executes a _batch file_ on the clients that emulates a simulation run (including the output of files).
 
 # Running PESTO
 
