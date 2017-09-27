@@ -94,5 +94,5 @@ If the return value is not 0 and neither 100, the error occurred in the task ins
 **PESTO** doesnt have a checking mechanism for the System Variables. If the System Variable exists, the new value will be appended, if ist not, it will be created with the values.
 #### Hints:
 * check misspelling
-* System Variable **value** is always a **LIST** -> `"keyword": ["value"]`
+* System Variable **value** is always a **LIST** -> `"keyword": ["value"]` ([[more Information|Running PESTO#system-variables]])
 
