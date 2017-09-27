@@ -16,9 +16,11 @@ In case of a missing (**not optional**) keyword from the _.json_ file, **PESTO**
 * all keywords are lower-case
 * read [[Running PESTO / Input Parameters|Running-PESTO#input-parameters]]
 ### Resources directory {resources directory} cant be found
-After reading the settings, **PESTO** combines _shared drive_ and _resources directory_ to get the absolute path of _resources directory_. For example `\\master-computer\x\Resources`. 
-- check Connection to shared drive
-- check resourcesdir
+After reading the settings, **PESTO** combines _shared drive_ and _resources directory_ to get the absolute path of _resources directory_, for example `\\master-computer\x\Resources`. Getting the error message below, can mean a problem with the _shared drive_ or with the _resources directory_.
+#### Hints:
+- check .json file for misspelling
+- check connection to shared drive
+- check resources directory
 
 ### PsKill window wont close and writes -> Connecting to "computer-name"...
 - Computer can be pinged but no Connection with pstools possible. 
