@@ -69,7 +69,7 @@ To test your [[Installation|Installation]] of **PESTO** this **example** can be 
 * **change** _pesto-client_path_ to the path **PESTO-client** was placed ([[more information|Running-PESTO#pesto-client_path]])
 * **change** _shared drive_ to the network path of your shared drive ([[more information|Running-PESTO#shared-drive]])
 * **change** _adminpassword_ to the password of your Administrator account ([[more information|Running-PESTO#administrator-password]])
-* **Run PESTO** from _Command Line_:
+* **Run PESTO** from _command line_:
 
     python  [PESTO directory]\PESTO-master\master.py [.json file directory]\settings.json
 
