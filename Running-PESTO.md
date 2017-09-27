@@ -229,6 +229,12 @@ _path1_ and _path2_ will be added to the **system variable** _PATH_.
 
 A new **system variable** _abc_ will be created, the values _xyz_ and _ijk_ will be added to it.
 
+The _value_ of a **System Variable** is always a **LIST**. 
+
+`"keyword":["value"]` creates a new System Variable _keyword_ with the value _value_.
+
+`"keyword":"value"` creates a new System Variable _keyword_ with the values: _v, a, l, u_ and _e_.
+
 ### Number of Windows Users
 
 **Optional parameter** (1 by default). It is the number of users per computer.
