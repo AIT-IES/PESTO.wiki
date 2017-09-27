@@ -19,7 +19,7 @@ Installing **PESTO** on your machine involves the following steps:
 * **PESTO** must be copied to the computers
 * a **shared drive** has to be prepared
 
-A complete description of these steps can be found in Section [[link|Installation]].
+A complete description of these steps can be found in Section [[Installation|Installation]].
 
 # Example
 
