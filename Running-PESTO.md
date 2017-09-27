@@ -87,7 +87,7 @@ _.JSON_ files can be created by using a library, created for this pupose or by h
 * _system variables_ (optional) -> changes in the system variables, if needed
 * _windows users_ (optional) -> number of Windows users per Computer
 * _port_ (optional) -> first port to be used (50000 by default)
-* _loglevel_ (optional) -> the level of the logging (INFO/WARNING)
+* _loglevel_ (optional) -> the level of the logging (INFO/DEBUG)
 * _user_ (optional) -> username and Password of the user, who should execute the tasks (just in case of 1 Windows user per Computer)
 
 ## Input Parameters
