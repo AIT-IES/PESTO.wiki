@@ -1,7 +1,7 @@
 ## General
 
 In this Section you can read about some possible errors and how to deal with them.  
-- see Installation and running Pesto
+For General Information about installing or running **PESTO** see Sections [[Installation|Installation]] and [[Running PESTO|Running PESTO]].
 - loglevel -> debug
 
 ### Settings file false formatted
