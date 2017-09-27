@@ -3,10 +3,10 @@
 In this Section you can read about some possible errors and how to deal with them.  
 For General Information about installing or running **PESTO** see Sections [[Installation|Installation]] and [[Running PESTO|Running PESTO]].
 
-To get more information of the process, change _loglevet_ to _debug_. ([[more Information|Running-PESTO#logging-level]])
+To get more information about the process, change _loglevel_ to _debug_. ([[more Information|Running-PESTO#logging-level]])
 
 ### Settings file false formatted
-- line and column
+In case of a false formatted _.json_ file, you get the error message above and for help, a line with the type and place of the format-error. (for Example: `Expecting ',' delimiter: line 40 column 1 (char 841)`
 
 ### No keyword found <keyword>
 - not optional keywords, check .json file
