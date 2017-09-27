@@ -12,6 +12,7 @@ In case of a false formatted _.json_ file, you get the error message above and f
 ### No keyword found {keyword}
 In case of a missing (**not optional**) keyword from the _.json_ file, **PESTO** stops running with the message above.
 #### Hints:
+* check maybe spelled incorrectly
 * all keywords are lower-case
 * read [[Running PESTO / Input Parameters|Running-PESTO#input-parameters]]
 ### Resources directory {resources directory} cant be found
