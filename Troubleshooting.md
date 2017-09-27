@@ -71,17 +71,25 @@ If an other program uses the same port on the Clients as **PESTO**, you get a si
 * if ist just a PESTO-Instance opened before, close it by hand (PsKill couldnt close it somehow..) 
 - choose other port-range -> [[Running PESTO / Port|Running PESTO#port]]
 
-### Return value of the Simulation 100 
-- workingdir couldnt be cleaned after the Simulation
-- results couldnt be copied
-- error in execution
+### Return value of the Simulation: 100 
+In case, the return value of a simulation is not 0, the task will be written in a file called _tasks_error_in_execution_ in the _results directory_. If the return value is 100, the error occured in **PESTO-client\Instance\runSimulation.py**.
+
+Possible reasons:
+* workingdir couldnt be cleaned after the Simulation
+* results couldnt be copied to the _results directory_
+* error in execution (most probable)
+
+#### Hints:
+* check _working directory_ (maybe not accessible)
+* check task (misspelling, existence of executable)
 
 ### Return value of the Simulation not 0
-- if 100 see before
-- if not 0 and not 100, ist the return value of the executed task.
-    - cant find a file or sg maybe... 
+In case, the return value of a simulation is not 0, the task will be written in a file called _tasks_error_in_execution_ in the _results directory_. If the return value is 100, see section before.
+
+If the return value is not 0 and neither 100, the error occurred in the task inside.
+#### Hints:
+* try to execute the task from a command line (in the _working directory_) by hand. 
 
 ### PESTO.json "keyword":"value"
 - value must be a list alone too
 
-### PsKIll cant kill xD
