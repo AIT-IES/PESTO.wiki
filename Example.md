@@ -73,11 +73,11 @@ To test your [[Installation|Installation]] of **PESTO** this **example** can be 
 
     python  [PESTO directory]\PESTO-master\master.py [.json file directory]\settings.json
 
-For the **first time PESTO** will be asking for the **Administrator password two times**. (once for **PsExec** and once for **PsKill**)
+When running **PESTO** for the **first time** you will be asked for the **Administrator password two times** (once for **PsExec** and once for **PsKill**).
 
-If you want to run the _example_ with more Windows users, change _windows users_ in the _.json_ file to an other number. (len(clients) * Windows users <= 20)
+If you want to run the _example_ with more Windows users, change _windows users_ in the _.json_ file to another number (# of clients * # of Windows users <= 20) ([[more information|Running-PESTO#shared-drive]])
 
-If you run the _example_ with **one user per Computer**, you can try to execute it as another _user_. ([[more information|Running-PESTO#user]])
+If you run the _example_ with **one user per Computer**, you can try to execute it as another _user_. ([[more information|Running-PESTO#number-of-windows-users]])
 
 
 ### Results
