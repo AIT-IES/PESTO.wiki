@@ -2,7 +2,8 @@
 
 In this Section you can read about some possible errors and how to deal with them.  
 For General Information about installing or running **PESTO** see Sections [[Installation|Installation]] and [[Running PESTO|Running PESTO]].
-- loglevel -> debug
+
+To get more information of the process, change _loglevet_ to _debug_. ([[more Information|Running PESTO#Logging Level]]
 
 ### Settings file false formatted
 - line and column
