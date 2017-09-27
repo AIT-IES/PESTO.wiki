@@ -47,15 +47,15 @@ Cant start PsExec (probably PsKill neither). Writes the error message above.
 * check if Administrator account is activated ([[more information|Installation#step-iii-activating-the-administrator-account]])
 * check if directory PsTools is added to the System PATH
 
-### PsKill and PsExec window jumps up and desappears
+### PsExec window jumps up and desappears
 PsExec can be started, but some error occurs while executing PESTO-Client.
 #### Hints: 
 - check _pesto-client_path_ (and if its really placed there on all machines) ([[more Information|Running-PESTO#pesto-client_path]])
-- acces denied !!!!!!!
 
-### Connected to some Clients but not to all
-- check at Computer -> manage -> shared drive sessions
-- possible with less then 20 Clients that the Connection Limit of the shared drive was reached -> Close by Hand
+### Timeout while connecting to clients
+**PESTO** connects to the Clients in a special order. If it cant connect to one of the clients, the Simulation wont be started. There are several possible reasons for this error. The most probably is, that the shared drive limit was reached.
+#### Hints:
+- check at _Computer (right click) -> manage -> Shared Folders -> Sessions_
 
 ### Cant see Simulation Output
 - on more Windows user or with a specified user ist normal -> written in the logfiles
