@@ -33,7 +33,7 @@ PsKill has no timeout setting, it waits until the master program runs.(PsExec ha
 * ping computer (if PsExec and PsKill starts, the computer can be pinged successfull (return value 0), but the ping maybe shows a message like: Reques timed out. or Destination host unreachable.  
 * check [[Installation / Firewall Settings|Installation#step-v-firewall-settings]]  
 
-### Computer: <computer-name> cant be pinged.
+### Computer: {computer-name} cant be pinged.
 **PESTO** checks all computers from the _client list_ by **pinging**.
 #### Hints:
 * check clients Name
@@ -47,7 +47,9 @@ Cant start PsExec (probably PsKill neither). Writes the error message above.
 * check if directory PsTools is added to the System PATH
 
 ### PsKill and PsExec window jumps up and desappears
-- check pesto-client_path (and if ist really correct on all machines)
+PsExec can be started, but some error occurs while executing PESTO-Client.
+#### Hints: 
+- check pesto-client_path (and if ist really correct on all machines) ([[more Information|]])
 - acces denied !!!!!!!
 
 ### Connected to some Clients but not to all
