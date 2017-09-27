@@ -9,12 +9,14 @@ To get more information about the process, change _loglevel_ to _debug_. ([[more
 In case of a false formatted _.json_ file, you get the error message above and for help, a line with the type and place of the format-error. (For example: `Expecting ',' delimiter: line 40 column 1 (char 841)`
 #### Hints:
 * use a predefined library to create _.json_ files (like the _json_ library in **python**)
+
 ### No keyword found {keyword}
 In case of a missing (**not optional**) keyword from the _.json_ file, **PESTO** stops running with the message above.
 #### Hints:
 * check maybe spelled incorrectly
 * all keywords are lower-case
 * read [[Running PESTO / Input Parameters|Running-PESTO#input-parameters]]
+
 ### Resources directory {resources directory} cant be found
 After reading the settings, **PESTO** combines _shared drive_ and _resources directory_ to get the absolute path of _resources directory_, for example `\\master-computer\x\Resources`. Getting the error message below, can mean a problem with the _shared drive_ or with the _resources directory_.
 #### Hints:
@@ -22,10 +24,14 @@ After reading the settings, **PESTO** combines _shared drive_ and _resources dir
 - check connection to shared drive
 - check resources directory
 
-### PsKill window wont close and writes -> Connecting to "computer-name"...
-- Computer can be pinged but no Connection with pstools possible. 
-- check maybe VM is shut down (it can be pinged with return value 0 but ist unreachable)
-- check Installation steps (Firewall Settings / Admin account)
+### PsKill window wont close, and writes -> Connecting to "computer-name"...
+**PESTO** checks computers on the _client list_ by **pinging**. A **Vitual Machine** on a cluster can be pinged (with return value 0) even if its **shut down**.
+
+PsKill has no timeout setting, it waits until the master program runs.(PsExec has 30 sec timeout, if no connection built in 30 sec it closes)
+#### Hints:
+- check computername or ip 
+- ping computer (if PsExec and PsKill starts, the computer can be pinged successfull (return value 0), but the ping maybe shows a message like: Reques timed out. or Destination host unreachable.  
+- check [[Installation|Installation]] steps (Firewall Settings / Administrator account)
 
 ### Computer: <computer-name> cant be pinged.
 -check Clients name, computername != vm-name !!!!!!!!!!
