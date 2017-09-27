@@ -31,7 +31,7 @@ PsKill has no timeout setting, it waits until the master program runs.(PsExec ha
 #### Hints:
 - check computername or ip 
 - ping computer (if PsExec and PsKill starts, the computer can be pinged successfull (return value 0), but the ping maybe shows a message like: Reques timed out. or Destination host unreachable.  
-- check [[Installation / Firewall Settings|Installation#step-v:-firewall-settings]]  
+- check [[Installation / Firewall Settings|Installation#step-v:]]  
 
 ### Computer: <computer-name> cant be pinged.
 -check Clients name, computername != vm-name !!!!!!!!!!
