@@ -7,7 +7,8 @@ To get more information about the process, change _loglevel_ to _debug_. ([[more
 
 ### Settings file false formatted
 In case of a false formatted _.json_ file, you get the error message above and for help, a line with the type and place of the format-error. (for Example: `Expecting ',' delimiter: line 40 column 1 (char 841)`
-
+#### Hints:
+* use a predefined library to create _.json_ files (like the _json_ library in **python**)
 ### No keyword found <keyword>
 - not optional keywords, check .json file
 
