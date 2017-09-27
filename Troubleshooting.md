@@ -49,7 +49,7 @@ Cant start PsExec (probably PsKill neither). Writes the error message above.
 ### PsKill and PsExec window jumps up and desappears
 PsExec can be started, but some error occurs while executing PESTO-Client.
 #### Hints: 
-- check pesto-client_path (and if ist really correct on all machines) ([[more Information|]])
+- check _pesto-client_path_ (and if its really placed there on all machines) ([[more Information|Running-PESTO#pesto-client_path]])
 - acces denied !!!!!!!
 
 ### Connected to some Clients but not to all
