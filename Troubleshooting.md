@@ -20,21 +20,25 @@ In case of a missing (**not optional**) keyword from the _.json_ file, **PESTO**
 ### Resources directory {resources directory} cant be found
 After reading the settings, **PESTO** combines _shared drive_ and _resources directory_ to get the absolute path of _resources directory_, for example `\\master-computer\x\Resources`. Getting the error message below, can mean a problem with the _shared drive_ or with the _resources directory_.
 #### Hints:
-- check .json file for misspelling
-- check connection to shared drive
-- check resources directory
+* check .json file for misspelling
+* check connection to shared drive
+* check resources directory
 
 ### PsKill window wont close, and writes -> Connecting to "computer-name"...
 **PESTO** checks computers on the _client list_ by **pinging**. A **Vitual Machine** on a cluster can be pinged (with return value 0) even if its **shut down**.
 
 PsKill has no timeout setting, it waits until the master program runs.(PsExec has 30 sec timeout, if no connection built in 30 sec it closes)
 #### Hints:
-- check computername or ip 
-- ping computer (if PsExec and PsKill starts, the computer can be pinged successfull (return value 0), but the ping maybe shows a message like: Reques timed out. or Destination host unreachable.  
-- check [[Installation / Firewall Settings|Installation#step-v-firewall-settings]]  
+* check computer name or ip 
+* ping computer (if PsExec and PsKill starts, the computer can be pinged successfull (return value 0), but the ping maybe shows a message like: Reques timed out. or Destination host unreachable.  
+* check [[Installation / Firewall Settings|Installation#step-v-firewall-settings]]  
 
 ### Computer: <computer-name> cant be pinged.
--check Clients name, computername != vm-name !!!!!!!!!!
+**PESTO** checks all computers from the _client list_ by **pinging**.
+#### Hints:
+* check clients Name
+* computername != VM-Name -> use the computers name, not the VM-name on the cluster
+* check if machine is  shut down
 
 ### PsKill and PsExec window jumps up and desappears
 - check pesto-client_path (and if ist really correct on all machines)
