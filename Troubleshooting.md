@@ -62,20 +62,14 @@ PsExec can be started, but some error occurs while executing PESTO-Client.
 If you get an error from inside of your Simulation, that some license files are missing, its because **PESTO** executes the Simulation on the Clients as the Administrator account (in one Windows user mode). 
 #### Hints: 
 - add license files to the Administrator account
-- you can specify an other user with licenses, to execute the Simulation ([[more Information|]]) 
+- you can specify an other user with licenses, to execute the Simulation ([[more Information|Running-PESTO#user]]) 
 
-### Writes Server started (does nothing else)
-- cant connect to all Clients (untill then)
-- connecting to Clients has 60 sec timeout for all Clients. 
-- after 60 sec u can see the logfiles with the possible Errors.
-- if no logfile from Clients( some Clients) -> psexec or connecting to shared drive failed
-- if shared drive Connection failed u can check on the Client -> PESTO-Client\ LOGFILES
-- if psexec failed -> nothing happened on the Client
-    - admin account / Firewall 
-
-### Port cant be used
-- check ports
-- choose other ports -> more info...
+### Only one usage of each socket address (protocol/network address/port) is normally permitted
+If an other program uses the same port on the Clients as **PESTO**, you get a similar error message as above. 
+#### Hints:
+* check programs on Client using ports
+* if ist just a PESTO-Instance opened before, close it by hand (PsKill couldnt close it somehow..) 
+- choose other port-range -> [[Running PESTO / Port|Running PESTO#port]]
 
 ### Return value of the Simulation 100 
 - workingdir couldnt be cleaned after the Simulation
