@@ -71,7 +71,7 @@ To test your [[Installation|Installation]] of **PESTO** this **example** can be 
 * **change** _adminpassword_ to the password of your Administrator account ([[more information|Running-PESTO#administrator-password]])
 * **RUN PESTO** from _Command Line_:
 
-    python ..\master.py ..\settings.json
+    python  [PESTO directory]\PESTO-master\master.py [.json file directory]\settings.json
 
 For the **first time PESTO** will be asking for the **Administrator password two times**. (once for **PsExec** and once for **PsKill**)
 
