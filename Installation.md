@@ -37,7 +37,7 @@ click: _Customize Installation_ and tag _install for all users_
 **PsTools** can be downloaded [here](https://docs.microsoft.com/en-us/sysinternals/downloads/pstools).
 After **PsTools** was downloaded, **PsExec** an **PsKill** must be installed on the computer. That means, its path needs to be added to the **System PATH**.
 
-(For example you copy the folder **PsTools** to _C:\_ and add the path _C:\PsTools_ to **System PATH**. (**PsTools** needs to be accessible for all users)
+(For example you copy the folder **PsTools** to C:\ and add the path _C:\PsTools_ to **System PATH**. (**PsTools** needs to be accessible for all users)
 
 ### Add path to System PATH
 
