@@ -112,8 +112,6 @@ _Control Panel -> System and Security -> Windows Firewall -> Advanced settings_
 
 In the _Advanced Settings -> Inbound Rules_ you can enable all the rules from the groups _File and Printer Sharing_ and _Remote Service Management_ by **clicking** on them and _Enable Rule_ (on the right side)
 
-BILD
-
 ### Change Firewall Settings from Command Line
 
 To do the same, type the following (for each group) in the _Command Line_ (**ran as Administrator**):
@@ -125,8 +123,6 @@ To do the same, type the following (for each group) in the _Command Line_ (**ran
 ## Step VI: Copy PESTO to the computers
 
 **PESTO** contains the folders **PESTO-master** and **PESTO-client**. The folder **PESTO-client** must be copied to all the **Clients**, to the **same directory**. (**PESTO-client** must be accessible for all Windows users!)
-
-Bild (C:\ mit client)
 
 The folder **PESTO-master** should be placed on the **Master** computer. 
 
@@ -145,6 +141,8 @@ To add the **Administrator account full control over the shared drive**:
 * Group or user names: _Add_
 * Add the **Administrator**.
 * Change permissions for the **Administrator** to **full control**
+
+BILD
 
 ## Step VIII (optional): Test PsExec
 
