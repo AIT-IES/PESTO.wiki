@@ -162,7 +162,9 @@ The **Masters Administrator account** must have **full control over the shared d
 
 It is possible to check and close the connections of the shared drive from the Master:
 
-right click on _Computer -> Manage -> Shared Folders -> Sessions_
+* right click on _Computer -> Manage -> Shared Folders -> Sessions_
+
+
 
 PESTO **creates** connections and **deletes** them after finishing the Simulation.
 
