@@ -35,7 +35,7 @@ click: _Customize Installation_ and tag _install for all users_
 **PESTO-master** uses **PsExec** to execute **PESTO-client**, **PSKill** to _kill_ all processes ran by **PSExec** (stops previous simulations on Clients) **PESTO-client** uses **PsExec** to execute the tasks as an other user.
 
 **PsTools** can be downloaded [here](https://docs.microsoft.com/en-us/sysinternals/downloads/pstools).
-After **PsTools** was downloaded, **PsExec** an **PsKill** must be installed on the computer. That means, its path needs to be added to the **System PATH**.
+After **PsTools** was downloaded, **PsExec** an **PsKill** must be installed on the computer. That means, their path needs to be added to the **System PATH**.
 
 (For example you copy the folder **PsTools** to C:\ and add the path _C:\PsTools_ to **System PATH**. (**PsTools** needs to be accessible for all users)
 
