@@ -148,7 +148,7 @@ To add the **Administrator account full control over the shared drive**:
 
 If you were following these steps carefully, your computers should be able to **execute commands remotely** with **PsExec** on the Clients.
 
-To **test** your computers, you can find folders named **client-test** and **master-test** in **PESTO-test**. In the Clients test folder, there is just a python file test.py, that will be executed by PsExec.**Copy** _client-test_ to the Clients _C:\_ directory. In the Masters test folder you can find a textfile called _clients.txt_ and a batch file called _test.bat_. **Copy** _master-test_ to the Master (anywhere).
+To **test** your computers, you can find folders named **client-test** and **master-test** in **PESTO-test**. In the Clients test folder, there is just a python file test.py, that will be executed by PsExec.**Copy** _client-test_ to the Clients C:\ directory. In the Masters test folder you can find a textfile called _clients.txt_ and a batch file called _test.bat_. **Copy** _master-test_ to the Master (anywhere).
 
 **Open** the file _client.txt_ and **write** your machine names or IP adresses in it (enter separated):
 
