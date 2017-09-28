@@ -43,15 +43,17 @@ After **PsTools** was downloaded, **PsExec** an **PsKill** must be installed on 
 
 _Control Panel -> System and Security -> System -> Advanced System Settings -> Environment Variables..._
 
-bilder...
+![](https://github.com/AIT-IES/PESTO/blob/master/doc/img/envvar.PNG)
 
 From _System Variables_ choose _Path_ and click on _edit_.
 
-bilder..
+![](https://github.com/AIT-IES/PESTO/blob/master/doc/img/sysvar.PNG)
 
 Append the following to the _Variable value_:
 
     ;[pathtoPsTools]
+
+![](https://github.com/AIT-IES/PESTO/blob/master/doc/img/var.PNG)
 
 ## Step III: Activating the Administrator account
 **PsExec** executes commands remotely as **THE Administrator**. On the Master you need the Administrator account activated because **PsExec** needs to be ran as **Administrator**. (there are differences between a user with administrator rights and the Administrator, if you run a command line as administrator and call psexec for remote execution it wont work, but if you run a simple command line (as any user) and call psexec with the 'runas /user:administrator' it will work, because the runas command calls the Administrator account)  
