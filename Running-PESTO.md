@@ -164,7 +164,7 @@ It is possible to check and close the connections of the shared drive from the M
 
 * right click on _Computer -> Manage -> Shared Folders -> Sessions_
 
-
+![](https://github.com/AIT-IES/PESTO/blob/master/doc/img/sharecheck.PNG)
 
 PESTO **creates** connections and **deletes** them after finishing the Simulation.
 
