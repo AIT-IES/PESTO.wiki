@@ -66,7 +66,7 @@ If the **Administrator account** is **activated**, you can check it from the _Co
      
     net user Administrator
 
-2 Bilder (control Panel und command line)
+![](https://github.com/AIT-IES/PESTO/blob/master/doc/img/adminactive.PNG)
 
 ### Activate Administrator account
 
@@ -142,7 +142,7 @@ To add the **Administrator account full control over the shared drive**:
 * Add the **Administrator**.
 * Change permissions for the **Administrator** to **full control**
 
-BILD
+![](https://github.com/AIT-IES/PESTO/blob/master/doc/img/shareddrive.PNG)
 
 ## Step VIII (optional): Test PsExec
 
