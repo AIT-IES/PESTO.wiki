@@ -26,9 +26,9 @@ After downloading it, run the installer and tag: _Add Python 3.X to PATH_
 
 click: _Customize Installation_ and tag _install for all users_
 
-noch ein Bild 
+![](https://github.com/AIT-IES/PESTO/blob/master/doc/img/customize.JPG)
 
-und noch ein
+![](https://github.com/AIT-IES/PESTO/blob/master/doc/img/allusers.JPG)
 
 ## Step II: Installing PsExec
 
