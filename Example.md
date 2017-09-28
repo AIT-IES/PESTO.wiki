@@ -87,7 +87,7 @@ If the example was succesful you will see:
 * a directory _example-Results_ created on the shared drive
 * the contents of this results directory will be 18 files (_result<X>.txt_), 
    * a file called _tasks_error_in_execution_ (it contains the two tasks _"exampl.bat result11"_ and _"xample.bat result12"_) 
-   * logfiles for all clients and the master. In the logfiles you can find information about the whole process, inclusive error messages. If the exemple was run with 20 Clients, the master logfile cant be copied to the shared drive -> it will be saved in the directory PESTO-master.
+   * logfiles for all clients and the master. In the logfiles you can find information about the whole process, inclusive error messages. If the example was run with 20 Clients, the master logfile cant be copied to the shared drive -> it will be saved in the directory PESTO-master.
 
 If the example wasnt successful, look up the procedure in the logfiles (the logfiles can be found in the _example-Results_ directory). 
 
