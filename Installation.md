@@ -22,7 +22,7 @@ You can download the latest version of **python** [here](https://www.python.org/
 
 After downloading it, run the installer and tag: _Add Python 3.X to PATH_
 
-da kommt ein Bild
+![](https://github.com/AIT-IES/PESTO/blob/master/doc/img/addpythontopath.JPG)
 
 click: _Customize Installation_ and tag _install for all users_
 
