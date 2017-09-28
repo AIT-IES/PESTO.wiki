@@ -142,7 +142,7 @@ To add the **Administrator account full control over the shared drive**:
 * Add the **Administrator**.
 * Change permissions for the **Administrator** to **full control**
 
-![]()
+![](https://github.com/AIT-IES/PESTO/blob/master/doc/img/addshareddrive.PNG)
 
 ## Step VIII (optional): Test PsExec
 
