@@ -171,4 +171,5 @@ If PsExec can't find your host:
 
 If the test wasn't successful you should check if all the steps were done correctly. If you can't find the mistake, you should try the test again, with **the Firewall shut down**.
 
+Following manuel was written for Windows 7. Other Windows versions maybe differ from the discription.
 In case of a successful test, you should read further [[how to run PESTO|Running PESTO]]
