@@ -13,7 +13,7 @@ Clicking on _start_ will execute _PESTO-master\master.py_ and the Simulation sta
 
 ![](https://github.com/AIT-IES/PESTO/blob/master/doc/img/guirun.PNG)
 
-### The way, it was created
+### Building the GUI from source
 
 The source code of **PESTO.exe** is located in the **PESTO-GUI** directory (_PESTO.py_). 
 
