@@ -4,4 +4,7 @@ Using **PESTO** with a **GUI** doesnt require any extra installation.  The execu
 
 ### The way, it was created
 
-The source code of **PESTO.exe** is found in the **PESTO-GUI** directory (_PESTO.py_).
+The source code of **PESTO.exe** is located in the **PESTO-GUI** directory (_PESTO.py_). 
+
+_PESTO.py_ uses [Gooey](https://github.com/chriskiehl/Gooey) to generate the GUI.
+
