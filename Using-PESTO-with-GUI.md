@@ -8,3 +8,6 @@ The source code of **PESTO.exe** is located in the **PESTO-GUI** directory (_PES
 
 _PESTO.py_ uses [Gooey](https://github.com/chriskiehl/Gooey) to generate the GUI.
 
+To create the executeble _PESTO.exe_ we used [PyInstaller](http://www.pyinstaller.org/) with the following settings:
+
+`pyinstaller --onefile --windowed pesto.py`
