@@ -2,6 +2,9 @@
 
 Using **PESTO** with a **GUI** doesnt require any extra installation.  The executable _PESTO.exe_ (from the **PESTO-GUI** directory) must be copied to the _master computer_ and it can be executed by "**double-click**" on it.
 
+After starting _PESTO.exe_ a window will appear, asking for two arguments:
+![]() 
+
 ### The way, it was created
 
 The source code of **PESTO.exe** is located in the **PESTO-GUI** directory (_PESTO.py_). 
