@@ -52,6 +52,10 @@ After the _.json_ file was created and the resource directory is prepared **PEST
 
 A complete description of how to run PESTO can be found [[here|Running PESTO]].
 
+# Using PESTO with GUI
+
+
+
 # Troubleshooting
 
 Multiple possible errors might occur while running **PESTO**. We were trying to collect some/most of them and tried to indicate possible [[solutions|Troubleshooting]]. 
