@@ -54,7 +54,7 @@ A complete description of how to run PESTO can be found [[here|Running PESTO]].
 
 # Using PESTO with GUI
 
-**PESTO** can be executed by "**double-clicking**" on **PESTO.exe** and the simulations can be started from a **GUI**. For more Information, see Section [[Use PESTO with GUI|Run PESTO with GUI]]
+**PESTO** can be executed by "**double-clicking**" on **PESTO.exe** and the simulations can be started from a **GUI**. For more Information, see Section [[Using PESTO with GUI|Using PESTO with GUI]]
 
 # Troubleshooting
 
