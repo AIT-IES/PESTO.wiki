@@ -11,6 +11,8 @@ After starting _PESTO.exe_ a window will appear, asking for two arguments:
 
 Clicking on _start_ will execute _PESTO-master\master.py_ and the Simulation starts, with the _master-output_ written in the **GUI**. 
 
+![Starting PESTO with GUI (1 Client)](https://github.com/AIT-IES/PESTO/blob/master/doc/img/guirun.PNG)
+
 ### The way, it was created
 
 The source code of **PESTO.exe** is located in the **PESTO-GUI** directory (_PESTO.py_). 
